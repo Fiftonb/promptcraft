@@ -11,10 +11,15 @@
 
 ## 📚 示例概念
 
-- [角色弧线](https://andreaJeannin.github.io/promptcraft/character_arc.html)
-- [冲突](https://andreaJeannin.github.io/promptcraft/conflict.html)
-- [主题](https://andreaJeannin.github.io/promptcraft/theme.html)
+- [角色弧线](https://fiftonb.github.io/promptcraft/character_arc.html)
+- [冲突](https://fiftonb.github.io/promptcraft/conflict.html)
+- [主题](https://fiftonb.github.io/promptcraft/theme.html)
 
 ## 🧠 适用人群
 
 - **作家：** 理解故事创作的核心机制
+
+## 感谢
+
+- [AndreaJeannin](https://github.com/AndreaJeannin/promptcraft)
+
