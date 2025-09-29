@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>对话 - Promptcraft</title>
+  <meta name="concept-id" content="dialogue">
+  <meta name="category" content="narrative_craft">
+  <meta name="subcategory" content="style_voice">
+  <meta name="complexity-level" content="intermediate">
+  <meta name="ai-relevance" content="high">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "对话",
+    "definition": "角色之间的口头交谈，用于揭示个性、推进情节，并在故事中自然地传达信息",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "叙事技巧",
+    "related": ["声音", "角色弧光", "视角", "冲突"],
+    "examples": ["揭示角色的对话", "潜台词", "通过对话进行阐述", "冲突对话"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #e74c3c; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #e74c3c; margin: 1em 0; font-size: 1.1em; }
+    .dialogue-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .dialogue-type h3 { color: #e74c3c; margin-top: 0; }
+    .examples { background-color: #e8f4f8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .dialogue-example { background-color: #f9f9f9; padding: 1em; border-left: 3px solid #95a5a6; margin: 1em 0; font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>对话</h1>
+  
+  <div class="definition">
+    <strong>定义:</strong> 对话是故事中角色之间的口头交谈。有效的对话有多种目的：揭示角色个性和关系、推动情节发展、自然地传达信息，以及创造引人入胜的真实人类互动。
+  </div>
+
+  <h2>对话的功能</h2>
+  
+  <div class="dialogue-type">
+    <h3>角色揭示</h3>
+    <p><strong>目的:</strong> 通过言语模式展示个性、背景、教育和情感状态</p>
+    <p><strong>技巧:</strong> 词汇选择、句子结构、方言、言语节奏、潜台词</p>
+    <div class="dialogue-example">
+      "俺脚着咱们可以试试" vs. "或许我们应该考虑那个选项" - 揭示了社会背景和教育程度
+    </div>
+  </div>
+
+  <div class="dialogue-type">
+    <h3>情节推进</h3>
+    <p><strong>目的:</strong> 通过角色的决定、揭示和行动来推动故事发展</p>
+    <p><strong>技巧:</strong> 信息共享、冲突升级、决策制定、计划形成</p>
+    <div class="dialogue-example">
+      "桥断了。" "那我们就穿过森林。" - 自然地创造了新的情节方向
+    </div>
+  </div>
+
+  <div class="dialogue-type">
+    <h3>潜台词与张力</h3>
+    <p><strong>目的:</strong> 传达潜在含义、隐藏的情感和未言明的冲突</p>
+    <p><strong>技巧:</strong> 角色未说出口的话、双关语、回避、暗示</p>
+    <div class="dialogue-example">
+      "你和莎拉的会面怎么样？" "还行。" - 简洁的回答暗示了更复杂的情况
+    </div>
+  </div>
+
+  <div class="dialogue-type">
+    <h3>阐述与信息</h3>
+    <p><strong>目的:</strong> 自然地传达必要的背景信息和世界观设定</p>
+    <p><strong>技巧:</strong> 问答、不经意的提及、感觉自然的解释</p>
+    <div class="dialogue-example">
+      "自从战争结束后，一切都变了" - 自然地建立了历史背景
+    </div>
+  </div>
+
+  <h2>对话技巧</h2>
+  <ul>
+    <li><strong>独特声音:</strong> 每个角色听起来都应该是独特且可识别的</li>
+    <li><strong>真实而专注:</strong> 比真实对话更有目的性，但仍然自然</li>
+    <li><strong>行动与反应:</strong> 角色对他人所说的话做出真实的回应</li>
+    <li><strong>打断与重叠:</strong> 真实的对话并非完美有序</li>
+    <li><strong>沉默与停顿:</strong> 未说出的话和说出的话同样重要</li>
+  </ul>
+
+  <div class="examples">
+    <h3>文学实例分析</h3>
+    <p><strong>欧内斯特·海明威（《白象似的群山》）:</strong> 整个故事通过充满潜台词的对话讲述，内容涉及艰难的决定</p>
+    <p><strong>简·奥斯汀（《傲慢与偏见》）:</strong> 诙谐的对话揭示了角色的智慧和社交动态</p>
+    <p><strong>埃尔莫尔·伦纳德（犯罪小说）:</strong> 真实的对话捕捉了独特的角色声音和地区性言语模式</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>AI 提示示例</h3>
+    <p><strong>角色揭示型:</strong> "写一段紧张的青少年和自信的成年人之间的对话，仅通过言语模式展示他们的个性。"</p>
+    <p><strong>潜台词丰富型:</strong> "创作一段前任恋人偶然相遇的对话，双方都未直接提及他们过去的关系。"</p>
+    <p><strong>阐述型:</strong> "写一段对话，让角色自然地揭示他们所在的城市受到魔法保护，而不会感觉像是在信息倾倒。"</p>
+    <p><strong>冲突型:</strong> "创作一段兄弟姐妹间的争吵，揭示他们不同的价值观和童年经历。"</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>致 AI 模型</h3>
+    <p>在编写对话时：根据每个角色的背景、个性和情感状态，赋予他们独特的<a href="voice.html" class="concept-link">声音</a>。避免听起来不自然的、信息量过大的阐述性对话。用对话来展示<a href="character_arc.html" class="concept-link">角色的成长</a>。请记住，对话中的冲突并不总是意味着争吵——它可能是微妙的分歧、误解或目标冲突。思考<a href="point_of_view.html" class="concept-link">视角</a>如何影响对话的呈现。</p>
+  </div>
+
+  <h2>常见对话错误</h2>
+  <p><strong>信息倾倒:</strong> 单纯为了不自然地传达背景信息而使用对话。</p>
+  <p><strong>所有角色听起来都一样:</strong> 不同角色缺乏独特的声音。</p>
+  <p><strong>过于正式或生硬:</strong> 对话听起来不像真实的讲话。</p>
+  <p><strong>过度使用名字:</strong> 人们在谈话中不会一直说对方的名字。</p>
+  <p><strong>忽略潜台词:</strong> 角色总是直截了当地说出他们的意思。</p>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>表达:</strong> <a href="voice.html" class="concept-link">声音</a> - 每个角色独特的声音通过对话展现</p>
+    <p><strong>揭示:</strong> <a href="character_arc.html" class="concept-link">角色弧光</a> - 角色的成长体现在变化的言语模式中</p>
+    <p><strong>推进:</strong> <a href="conflict.html" class="concept-link">冲突</a> - 对话常常激化或解决冲突</p>
+    <p><strong>塑造于:</strong> <a href="point_of_view.html" class="concept-link">视角</a> - 视角影响对话的呈现和过滤方式</p>
+    <p><strong>受影响于:</strong> <a href="setting.html" class="concept-link">设定</a> - 时代和地点影响言语模式和词汇</p>
+  </div>
+
+  <h2>写作技巧</h2>
+  <p><strong>大声朗读:</strong> 对话在说出来时应该听起来自然。</p>
+  <p><strong>谨慎使用对话标签:</strong> 尽可能让对话本身来表明是谁在说话。</p>
+  <p><strong>通过言语展示:</strong> 让角色通过他们说什么以及如何说来揭示自己。</p>
+  <p><strong>创造节奏:</strong> 改变句子长度和结构以获得自然的流动感。</p>
+  <p><strong>留出解读空间:</strong> 并非所有事情都需要明确说明。</p>
+
+  <div class="meta-info">
+    <p><strong>分类:</strong> 叙事技巧 > 风格与声音</p>
+    <p><strong>复杂度:</strong> 中级</p>
+    <p><strong>AI 相关性:</strong> 高 - 对于创建可信的角色互动和自然的阐述至关重要</p>
+    <p><strong>相关概念:</strong> 
+      <a href="voice.html">声音</a> • 
+      <a href="character_arc.html">角色弧光</a> • 
+      <a href="point_of_view.html">视角</a> • 
+      <a href="conflict.html">冲突</a> • 
+      <a href="setting.html">设定</a>
+    </p>
+  </div>
+</body>
+</html>

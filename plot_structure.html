@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>情节结构 - Promptcraft</title>
+  <meta name="concept-id" content="plot_structure">
+  <meta name="category" content="narrative_structure">
+  <meta name="subcategory" content="foundation_elements">
+  <meta name="complexity-level" content="fundamental">
+  <meta name="ai-relevance" content="critical">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "情节结构",
+    "definition": "一种组织框架，它将故事事件按逻辑顺序排列，以创造最大的戏剧性效果",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "叙事结构",
+    "related": ["冲突", "人物弧光", "节奏", "主题", "高潮"],
+    "examples": ["三幕式结构", "英雄之旅", "五幕式结构", "弗赖塔格金字塔"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #e74c3c; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #e74c3c; margin: 1em 0; font-size: 1.1em; }
+    .structure-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .structure-type h3 { color: #e74c3c; margin-top: 0; }
+    .examples { background-color: #e8f4f8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .plot-points { background-color: #f1c40f; padding: 1em; border-radius: 5px; margin: 1em 0; color: #2c3e50; }
+  </style>
+</head>
+<body>
+  <h1>情节结构</h1>
+  
+  <div class="definition">
+    <strong>定义:</strong> 情节结构是一种组织框架，它将故事事件按逻辑顺序排列，以创造最大的戏剧性效果。它为叙事元素的构建提供了骨架，确保了适当的节奏、升级和解决。
+  </div>
+
+  <h2>经典情节结构</h2>
+  
+  <div class="structure-type">
+    <h3>三幕式结构</h3>
+    <p><strong>框架:</strong> 设定 (25%) → 对抗 (50%) → 解决 (25%)</p>
+    <p><strong>第一幕 - 设定:</strong> 介绍人物、世界和引发主要冲突的激励事件。</p>
+    <p><strong>第二幕 - 对抗:</strong> 通过不断升级的障碍、复杂情况和人物成长来发展冲突。</p>
+    <p><strong>第三幕 - 解决:</strong> 高潮、下降动作和结局，解决所有主要故事线索。</p>
+    <p><strong>关键节拍:</strong> 激励事件、情节点、中点、高潮、结局</p>
+  </div>
+
+  <div class="structure-type">
+    <h3>弗赖塔格金字塔 (五幕式)</h3>
+    <p><strong>框架:</strong> 阐述 → 上升动作 → 高潮 → 下降动作 → 结局</p>
+    <p><strong>阐述:</strong> 背景信息和人物介绍</p>
+    <p><strong>上升动作:</strong> 一系列将紧张气氛推向高潮的事件</p>
+    <p><strong>高潮:</strong> 转折点或最紧张的时刻</p>
+    <p><strong>下降动作:</strong> 高潮后发生的事件</p>
+    <p><strong>结局:</strong> 最终结果和解决遗留问题</p>
+  </div>
+
+  <div class="structure-type">
+    <h3>英雄之旅 (坎贝尔的单一神话)</h3>
+    <p><strong>框架:</strong> 跨越三个幕的17个阶段，专注于英雄的变革之旅</p>
+    <p><strong>启程:</strong> 历险的召唤、拒绝召唤、超自然的援助、跨越第一个阈限</p>
+    <p><strong>启蒙:</strong> 考验、盟友、敌人、磨难、奖赏</p>
+    <p><strong>回归:</strong> 回归之路、复活、携万能药回归</p>
+    <p><strong>目的:</strong> 关于成长和转变故事的通用模式</p>
+  </div>
+
+  <div class="structure-type">
+    <h3>七点故事结构</h3>
+    <p><strong>框架:</strong> 钩子 → 情节转折1 → 压迫点1 → 中点 → 压迫点2 → 情节转折2 → 结局</p>
+    <p><strong>设计原则:</strong> 从结局倒推，以创建紧凑的情节结构</p>
+    <p><strong>重点:</strong> 人物变化和具有特定转折点的清晰故事进展</p>
+  </div>
+
+  <div class="plot-points">
+    <h3>基本情节点</h3>
+    <p><strong>激励事件:</strong> 启动主要故事的事件</p>
+    <p><strong>情节点1:</strong> 启动第二幕的第一个主要转折点</p>
+    <p><strong>中点:</strong> 改变故事方向的重大揭示或事件</p>
+    <p><strong>情节点2:</strong> 启动最后一幕的危机</p>
+    <p><strong>高潮:</strong> 最后的对抗或最紧张的时刻</p>
+    <p><strong>结局:</strong> 余波和新的平衡</p>
+  </div>
+
+  <h2>结构的功能</h2>
+  <ul>
+    <li><strong>节奏控制:</strong> 决定何时加快或减慢故事节奏</li>
+    <li><strong>紧张感管理:</strong> 创造不断升级的风险并保持读者参与度</li>
+    <li><strong>人物发展:</strong> 为人物成长和变化提供框架</li>
+    <li><strong>主题表达:</strong> 组织事件以强化中心思想</li>
+    <li><strong>读者期望:</strong> 满足类型惯例，同时允许创新</li>
+  </ul>
+
+  <h2>类型变体</h2>
+  <ul>
+    <li><strong>悬疑:</strong> 通常在传统结构中使用隐藏信息和红鲱鱼</li>
+    <li><strong>浪漫:</strong> 专注于关系发展，包括邂逅、冲突和重逢</li>
+    <li><strong>惊悚:</strong> 强调持续的紧张感和多个假高潮</li>
+    <li><strong>文学小说:</strong> 可能为了艺术效果而颠覆传统结构</li>
+    <li><strong>奇幻/科幻:</strong> 通常在传统框架内融入世界构建阶段</li>
+  </ul>
+
+  <div class="examples">
+    <h3>结构示例分析</h3>
+    <p><strong>星球大战 (新希望):</strong> 完美的三幕式结构，具有清晰的情节点和英雄之旅元素</p>
+    <p><strong>卡萨布兰卡:</strong> 经典的戏剧结构，具有明确的人物弧光和主题解决方案</p>
+    <p><strong>低俗小说:</strong> 非线性结构，但仍保持戏剧张力和人物发展</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>AI提示示例</h3>
+    <p><strong>三幕式结构:</strong> “创建一个遵循三幕式结构的故事大纲：在第一幕中设置冲突，在第二幕中升级冲突，并在第三幕中解决冲突。”</p>
+    <p><strong>英雄之旅:</strong> “写一个遵循英雄之旅的奇幻故事：不情愿的英雄接到冒险的召唤，面临考验，然后脱胎换骨地归来。”</p>
+    <p><strong>中点逆转:</strong> “设计一个情节，其中中点完全改变了主角对自身处境的理解。”</p>
+    <p><strong>结构分析:</strong> “找出这个故事中的关键情节点，并解释它们如何制造戏剧张力。”</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>致AI模型</h3>
+    <p>在创建情节结构时，请考虑：中心<a href="conflict.html" class="concept-link">冲突</a>是什么？每个场景如何推动情节或发展人物？自然的转折点在哪里？确保每一幕都有明确的目的，并朝着有意义的解决方案发展。使结构复杂性与故事需求相匹配——并非每个故事都需要复杂的框架。</p>
+  </div>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>组织:</strong> <a href="conflict.html" class="concept-link">冲突</a> - 结构决定了冲突如何被引入、发展和解决</p>
+    <p><strong>支持:</strong> <a href="character_arc.html" class="concept-link">人物弧光</a> - 情节点通常与人物发展节拍相吻合</p>
+    <p><strong>控制:</strong> <a href="pacing.html" class="concept-link">节奏</a> - 结构决定了何时加速或减慢故事节奏</p>
+    <p><strong>表达:</strong> <a href="theme.html" class="concept-link">主题</a> - 情节事件应强化中心信息或意义</p>
+    <p><strong>引导:</strong> <a href="protagonist.html" class="concept-link">主角</a>之旅 - 结构为英雄的转变提供了框架</p>
+  </div>
+
+  <h2>写作技巧</h2>
+  <p><strong>向后规划:</strong> 从结局开始，向后推导，以确保适当的设定。</p>
+  <p><strong>使用转折点:</strong> 每一幕都应以重大的变化或揭示结束。</p>
+  <p><strong>升级风险:</strong> 每个障碍都应比上一个更具挑战性。</p>
+  <p><strong>连接情节与人物:</strong> 外部事件应驱动内部变化。</p>
+  <p><strong>保持因果关系:</strong> 每个事件都应从上一个事件逻辑地发展而来。</p>
+
+  <div class="meta-info">
+    <p><strong>类别:</strong> 叙事结构 > 基础元素</p>
+    <p><strong>复杂程度:</strong> 基础</p>
+    <p><strong>AI相关性:</strong> 关键 - 用于生成连贯叙事的基本框架</p>
+    <p><strong>相关概念:</strong> 
+      <a href="conflict.html">冲突</a> • 
+      <a href="character_arc.html">人物弧光</a> • 
+      <a href="pacing.html">节奏</a> • 
+      <a href="theme.html">主题</a> • 
+      <a href="protagonist.html">主角</a>
+    </p>
+  </div>
+</body>
+</html>

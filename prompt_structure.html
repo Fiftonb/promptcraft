@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>提示结构 - Promptcraft</title>
+  <meta name="concept-id" content="prompt_structure">
+  <meta name="category" content="ai_interaction">
+  <meta name="subcategory" content="prompt_engineering">
+  <meta name="complexity-level" content="advanced">
+  <meta name="ai-relevance" content="critical">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "提示结构",
+    "definition": "在AI提示中系统性组织指令、上下文和参数，通过清晰传达意图、约束和期望输出格式来实现特定创意写作成果",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft写作概念"
+    },
+    "broader": "AI交互",
+    "related": ["提示", "创意约束", "语调", "体裁", "角色发展"],
+    "examples": ["上下文-任务-格式", "角色-目标-约束", "设置-挑战-输出"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #e67e22; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #e67e22; margin: 1em 0; font-size: 1.1em; }
+    .structure-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .structure-type h3 { color: #e67e22; margin-top: 0; }
+    .examples { background-color: #fdf2e9; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .component-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1em; margin: 1em 0; }
+    .component-card { background-color: #fafafa; padding: 1em; border-radius: 5px; border-left: 3px solid #e67e22; }
+    .template-box { background-color: #f8f9fa; border: 1px solid #dee2e6; padding: 1.5em; margin: 1em 0; border-radius: 5px; font-family: 'Courier New', monospace; font-size: 0.9em; }
+    .good-example { border-left: 4px solid #27ae60; background-color: #d5f4e6; }
+    .poor-example { border-left: 4px solid #e74c3c; background-color: #fdf2f2; }
+    .best-practices { background-color: #e8f5e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+  </style>
+</head>
+<body>
+  <h1>提示结构</h1>
+  
+  <div class="definition">
+    <strong>定义：</strong>提示结构是在AI提示中系统性组织指令、上下文和参数，以实现特定创意写作成果的方法。它涉及信息的战略性安排，清晰传达意图，建立约束，并引导AI朝向期望的输出格式和质量水平。
+  </div>
+
+  <h2>核心结构框架</h2>
+  
+  <div class="structure-type">
+    <h3>上下文-任务-格式 (CTF)</h3>
+    <p><strong>模式：</strong>建立情境 → 定义具体任务 → 指定输出要求</p>
+    <p><strong>最适用于：</strong>有特定输出需求的目标创意任务</p>
+    <div class="template-box good-example">
+<strong>上下文：</strong>你正在创作一个设定在1940年代洛杉矶的黑色侦探故事。
+<strong>任务：</strong>创建一个侦探在夜总会发现关键线索的场景。
+<strong>格式：</strong>以第一人称写作300-400字，强调氛围和内心独白。
+    </div>
+  </div>
+
+  <div class="structure-type">
+    <h3>角色-目标-约束 (RGC)</h3>
+    <p><strong>模式：</strong>定义AI角色 → 确立目标 → 设定创意边界</p>
+    <p><strong>最适用于：</strong>需要特定专业知识模拟的复杂创意项目</p>
+    <div class="template-box good-example">
+<strong>角色：</strong>扮演一位经验丰富的奇幻世界构建者和讲故事者。
+<strong>目标：</strong>为我的小说开发一个基于情感共鸣的魔法系统。
+<strong>约束：</strong>必须有明确的代价，避免过于强大，并与同理心和理解的主题相连接。
+    </div>
+  </div>
+
+  <div class="structure-type">
+    <h3>设置-挑战-输出 (SCO)</h3>
+    <p><strong>模式：</strong>提供叙事基础 → 呈现创意问题 → 定义解决方案格式</p>
+    <p><strong>最适用于：</strong>开发特定故事元素或解决叙事问题</p>
+    <div class="template-box good-example">
+<strong>设置：</strong>我的主角是一个试图诚实生活的改过自新的小偷。
+<strong>挑战：</strong>他们必须在保持隐藏身份或使用技能救人之间做出选择。
+<strong>输出：</strong>创建这个关键场景，展示他们的内心冲突和决策过程。
+    </div>
+  </div>
+
+  <div class="structure-type">
+    <h3>层级-构建-精炼 (LBR)</h3>
+    <p><strong>模式：</strong>建立基础 → 增加复杂性 → 打磨和具体化</p>
+    <p><strong>最适用于：</strong>复杂创意元素的迭代开发</p>
+    <div class="template-box good-example">
+<strong>层级：</strong>创建一个基本角色：反乌托邦未来中的年轻科学家。
+<strong>构建：</strong>增加个人利害关系：他们的研究可能拯救垂死的父母。
+<strong>精炼：</strong>展示当政府想要将他们的工作武器化时，这种动机如何与他们的道德准则产生冲突。
+    </div>
+  </div>
+
+  <h2>基本结构组件</h2>
+  <div class="component-grid">
+    <div class="component-card">
+      <h4>上下文设定</h4>
+      <p>建立创意环境、体裁期望和塑造创意任务的相关背景信息。</p>
+    </div>
+    <div class="component-card">
+      <h4>任务定义</h4>
+      <p>明确指定你想创建的内容—场景、角色、对话、情节点—并具有适当的范围和焦点。</p>
+    </div>
+    <div class="component-card">
+      <h4>参数规范</h4>
+      <p>定义输出的长度、风格、视角、语调和其他技术要求。</p>
+    </div>
+    <div class="component-card">
+      <h4>创意约束</h4>
+      <p>建立聚焦创造力的边界—体裁惯例、角色限制、主题要求。</p>
+    </div>
+    <div class="component-card">
+      <h4>质量指标</h4>
+      <p>指定期望的质量标志—情感影响、叙事复杂性、角色深度、氛围丰富度。</p>
+    </div>
+    <div class="component-card">
+      <h4>输出格式</h4>
+      <p>定义结果应如何呈现—叙事散文、对话格式、要点列表、结构化分析。</p>
+    </div>
+  </div>
+
+  <h2>高级结构技巧</h2>
+  <ul>
+    <li><strong>分层指令：</strong>通过顺序指令层而非单一复杂请求来构建复杂性</li>
+    <li><strong>条件分支：</strong>根据叙事需求或创意选择提供不同路径</li>
+    <li><strong>参考集成：</strong>包含特定示例或风格参考以指导AI理解</li>
+    <li><strong>迭代改进：</strong>构建提示以进行来回开发和改进</li>
+    <li><strong>多模态请求：</strong>在结构化序列中组合不同类型的创意输出</li>
+  </ul>
+
+  <div class="examples">
+    <h3>结构对比</h3>
+    <div class="poor-example template-box">
+<strong>糟糕的结构：</strong>
+"写一个关于龙和骑士的故事，但要让它与众不同且有趣，有好的角色。"
+<em>问题：任务模糊，无上下文，参数不明确，无创意方向</em>
+    </div>
+    <div class="good-example template-box">
+<strong>改进的结构：</strong>
+<strong>上下文：</strong>在现代环境中颠覆传统奇幻比喻
+<strong>任务：</strong>写一个场景，其中一位企业律师（现代"骑士"）与一条龙进行谈判，而这条龙实际上是一位被误解的环保活动家
+<strong>格式：</strong>400-500字，对话为主，讽刺语调
+<strong>焦点：</strong>突出官僚主义与真正生态关切之间的荒谬对比
+    </div>
+  </div>
+
+  <div class="best-practices">
+    <h3>结构最佳实践</h3>
+    <p><strong>以目的为先：</strong>以明确的创意意图和期望结果开始提示</p>
+    <p><strong>逻辑排序：</strong>从一般上下文到具体要求有序排列指令</p>
+    <p><strong>使用主动语言：</strong>采用具体、面向行动的动词而非被动结构</p>
+    <p><strong>平衡自由度和方向：</strong>提供足够指导而不扼杀创意诠释</p>
+    <p><strong>包含质量检查点：</strong>构建评估和改进输出质量的方法</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>结构化提示示例</h3>
+    <p><strong>角色发展：</strong>"角色：性格心理学家 | 目标：分析我的主角为何害怕承诺 | 约束：根植于童年经历，连接到主要情节冲突 | 输出：心理档案，包含3个具体行为表现"</p>
+    <p><strong>场景创建：</strong>"上下文：哥特式恐怖，废弃豪宅 | 任务：写一个主角发现家族秘密的场景 | 格式：500字，第三人称有限视角，营造恐惧感 | 焦点：感官细节和情感揭示"</p>
+    <p><strong>对话创作：</strong>"设置：两位现在成为对手的前朋友 | 挑战：尽管有背叛，他们必须合作 | 输出：10-15行真实对话，展示紧张关系、历史和勉强合作"</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>对AI模型</h3>
+    <p>处理结构化提示时，请识别：核心创意请求是什么？哪些约束塑造了回应？指定了哪些叙事元素（如<a href="character_arc.html" class="concept-link">角色发展</a>、<a href="voice.html" class="concept-link">语调</a>、<a href="genre.html" class="concept-link">体裁</a>）？如何衡量质量？系统地组织你的创意过程以解决每个组件，同时保持叙事连贯性。</p>
+  </div>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>组织：</strong><a href="prompt.html" class="concept-link">提示</a> - 为有效提示组成提供系统框架</p>
+    <p><strong>实施：</strong><a href="creative_constraints.html" class="concept-link">创意约束</a> - 构建如何传达和应用限制</p>
+    <p><strong>指定：</strong><a href="voice.html" class="concept-link">语调</a> - 指导如何实现叙事语调和风格</p>
+    <p><strong>引导：</strong><a href="genre.html" class="concept-link">体裁</a> - 传达需要遵循的体裁期望和惯例</p>
+    <p><strong>塑造：</strong><a href="character_arc.html" class="concept-link">角色发展</a> - 指导角色发展应如何展开</p>
+  </div>
+
+  <h2>常见结构问题</h2>
+  <p><strong>信息过载：</strong>在单个提示中包含过多指令，导致混淆或执行不完整。</p>
+  <p><strong>模糊层次：</strong>未能对指令进行优先排序，使得哪些元素最重要变得不明确。</p>
+  <p><strong>缺乏上下文：</strong>提供任务但没有足够的背景信息以保证质量执行。</p>
+  <p><strong>矛盾指令：</strong>包含相互冲突的要求，创造不可能的创意约束。</p>
+  <p><strong>模糊成功标准：</strong>未定义如何评估创意输出是否满足期望。</p>
+
+  <div class="meta-info">
+    <p><strong>分类：</strong>AI交互 > 提示工程</p>
+    <p><strong>复杂度：</strong>高级</p>
+    <p><strong>AI相关性：</strong>关键 - AI辅助创意写作的基本要素</p>
+    <p><strong>相关概念：</strong> 
+      <a href="prompt.html">提示</a> • 
+      <a href="creative_constraints.html">创意约束</a> • 
+      <a href="voice.html">语调</a> • 
+      <a href="genre.html">体裁</a> • 
+      <a href="character_arc.html">角色发展</a>
+    </p>
+  </div>
+</body>
+</html>

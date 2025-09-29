@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>创意约束 - Promptcraft</title>
+  <meta name="concept-id" content="creative_constraints">
+  <meta name="category" content="ai_interaction">
+  <meta name="subcategory" content="prompt_engineering">
+  <meta name="complexity-level" content="intermediate">
+  <meta name="ai-relevance" content="very-high">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "创意约束",
+    "definition": "为激发创新、聚焦艺术表达而刻意对创作施加的限制或规则",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "提示工程",
+    "related": ["提示结构", "体裁", "风格", "形式"],
+    "examples": ["十四行诗形式", "推特小说", "六字故事", "带特定参数的写作提示"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #9b59b6; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #9b59b6; margin: 1em 0; font-size: 1.1em; }
+    .constraint-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .constraint-type h3 { color: #9b59b6; margin-top: 0; }
+    .examples { background-color: #f3e5f5; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #e8f5e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .benefit-box { background-color: #e8f5e8; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #4caf50; }
+  </style>
+</head>
+<body>
+  <h1>创意约束</h1>
+  
+  <div class="definition">
+    <strong>定义：</strong> 创意约束是为激发创新、聚焦艺术表达、引导创意走向特定方向而刻意对创作施加的限制或规则。约束非但不会限制创造力，反而会通过提供结构、在既定边界内倒逼新颖解决方案的方式，出人意料地增强创造力。
+  </div>
+
+  <div class="benefit-box">
+    <h3>为什么约束能增强创造力</h3>
+    <p><strong>专注：</strong> 约束消除了无限的可能性，帮助创作者专注于工作的特定方面。</p>
+    <p><strong>创新：</strong> 限制会倒逼创造性的问题解决和意想不到的解决方案。</p>
+    <p><strong>完成度：</strong> 明确的界限使项目更易于管理和实现。</p>
+    <p><strong>原创性：</strong> 在独特的约束下工作，往往能产生与众不同、令人难忘的成果。</p>
+  </div>
+
+  <h2>创意约束的类型</h2>
+  
+  <div class="constraint-type">
+    <h3>形式约束</h3>
+    <p><strong>描述：</strong> 关于结构、形式或技术规格的规则。</p>
+    <p><strong>示例：</strong> 十四行诗的14行结构，俳句的5-7-5音节模式，六字故事，缺字母文（避免使用特定字母）</p>
+    <p><strong>AI应用：</strong> "写一个恰好100个单词的故事" 或 "创作一首诗，每句诗的首字母按字母表顺序排列"</p>
+  </div>
+
+  <div class="constraint-type">
+    <h3>内容约束</h3>
+    <p><strong>描述：</strong> 对主题、题材或叙事元素的限制。</p>
+    <p><strong>示例：</strong> 故事发生地固定在单一地点，只有对话的叙事，通过拾得文件讲述的故事</p>
+    <p><strong>AI应用：</strong> "写一个从未直接描述怪物的恐怖故事" 或 "只用偷听来的对话讲述一个爱情故事"</p>
+  </div>
+
+  <div class="constraint-type">
+    <h3>风格约束</h3>
+    <p><strong>描述：</strong> 管理语言使用、语调或叙事声音的规则。</p>
+    <p><strong>示例：</strong> 写作中不使用形容词，只使用现在时，避免使用字母'e'（如小说《盖茨比》）</p>
+    <p><strong>AI应用：</strong> "以警方报告的风格写作" 或 "只用问题来讲述故事"</p>
+  </div>
+
+  <div class="constraint-type">
+    <h3>时间约束</h3>
+    <p><strong>描述：</strong> 基于时间的创作或故事时间框架限制。</p>
+    <p><strong>示例：</strong> 全国小说写作月（一个月写一部小说），闪小说比赛，实时发生的故事</p>
+    <p><strong>AI应用：</strong> "写一个在五分钟内展开的完整人物弧光" 或 "创作一个每段代表一年的故事"</p>
+  </div>
+
+  <div class="constraint-type">
+    <h3>程序约束</h3>
+    <p><strong>描述：</strong> 关于创作过程本身的规则。</p>
+    <p><strong>示例：</strong> 剪裁法，用非惯用手写作，使用随机词语生成器</p>
+    <p><strong>AI应用：</strong> "将这三个随机词语融入一个连贯的叙事中" 或 "写一个每句话都必须包含一种颜色的故事"</p>
+  </div>
+
+  <h2>历史与文学实例</h2>
+  <div class="examples">
+    <h3>著名的约束性作品</h3>
+    <p><strong>乌力波运动：</strong> 探索写作中数学约束的法国文学团体</p>
+    <p><strong>厄尔尼斯特·文森特·赖特的《盖茨比》：</strong> 一本五万字的小说，通篇没有使用字母'e'</p>
+    <p><strong>伊塔洛·卡尔维诺的《如果在冬夜，一个旅人》：</strong> 一本有着严格结构约束的小说</p>
+    <p><strong>推特小说：</strong> 在280个字符以内讲述的完整故事</p>
+    <p><strong>道格玛95：</strong> 有着严格创作规则的电影运动</p>
+    <p><strong>传统形式：</strong> 十四行诗、维拉内拉诗、班顿诗 - 都有严格的结构要求</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>带约束的AI提示示例</h3>
+    <p><strong>字数统计：</strong> "用恰好55个单词写一个完整的悲剧"</p>
+    <p><strong>视角：</strong> "从凶器的视角讲述一个谋杀悬疑故事"</p>
+    <p><strong>词汇：</strong> "只用中世纪农民能理解的词语写一个科幻故事"</p>
+    <p><strong>结构：</strong> "创作一个每段都以同一个词开头和结尾的故事"</p>
+    <p><strong>内容：</strong> "写一部主角从未亲身见面的浪漫喜剧"</p>
+    <p><strong>格式：</strong> "以一系列购物清单的形式讲述一个史诗奇幻故事"</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>致AI模型</h3>
+    <p>创意约束对于AI写作尤其有价值，因为它们：1）提供明确的参数，防止产生泛泛的输出；2）强制应对特定的技术挑战；3）创建可衡量的成功标准；4）鼓励熟悉元素的全新组合。在给定约束时，应专注于在遵守规则的同时挑战边界——这种张力能产生最有趣的结果。</p>
+  </div>
+
+  <h2>设计有效的约束</h2>
+  <p><strong>具体而不受限：</strong> 约束应起引导作用，而不是完全决定结果。</p>
+  <p><strong>有意义的限制：</strong> 最好的约束与作品的主题或目标相关。</p>
+  <p><strong>可扩展的难度：</strong> 从简单开始，随着对约束的适应性增强而增加复杂性。</p>
+  <p><strong>清晰的规则：</strong> 模糊的约束会造成困惑，而非创造力。</p>
+  <p><strong>生成潜力：</strong> 好的约束能启发多种可能的解决方案。</p>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>塑造：</strong> <a href="prompt_structure.html" class="concept-link">提示结构</a> - 约束为有效的提示提供了框架</p>
+    <p><strong>定义：</strong> <a href="genre.html" class="concept-link">体裁</a> - 许多体裁由其约束和惯例定义</p>
+    <p><strong>影响：</strong> <a href="voice.html" class="concept-link">声音</a> - 风格约束直接影响叙事声音</p>
+    <p><strong>引导：</strong> <a href="theme.html" class="concept-link">主题</a> - 约束可以集中主题探索</p>
+    <p><strong>构建：</strong> <a href="plot_structure.html" class="concept-link">情节结构</a> - 形式约束常常决定故事结构</p>
+    <p><strong>影响：</strong> <a href="character_arc.html" class="concept-link">人物弧光</a> - 约束可以限制或集中人物发展</p>
+  </div>
+
+  <h2>AI的常见约束类别</h2>
+  <p><strong>长度约束：</strong> 单词数、字符数、句子数</p>
+  <p><strong>词汇约束：</strong> 阅读水平、禁用词、必用词</p>
+  <p><strong>结构约束：</strong> 特定格式、重复元素、数学模式</p>
+  <p><strong>体裁融合：</strong> 结合不相容的体裁或风格</p>
+  <p><strong>视角约束：</strong> 不寻常的观点或叙事限制</p>
+  <p><strong>时间约束：</strong> 特定时间段、年代限制</p>
+
+  <div class="meta-info">
+    <p><strong>类别：</strong> AI互动 > 提示工程</p>
+    <p><strong>复杂度：</strong> 中级</p>
+    <p><strong>AI相关性：</strong> 非常高 - 对于生成专注、创新的创意内容至关重要</p>
+    <p><strong>相关概念：</strong> 
+      <a href="prompt_structure.html">提示结构</a> • 
+      <a href="genre.html">体裁</a> • 
+      <a href="voice.html">声音</a> • 
+      <a href="theme.html">主题</a> • 
+      <a href="form.html">形式</a>
+    </p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>视角 - Promptcraft</title>
+  <meta name="concept-id" content="point_of_view">
+  <meta name="category" content="narrative_craft">
+  <meta name="subcategory" content="style_voice">
+  <meta name="complexity-level" content="intermediate">
+  <meta name="ai-relevance" content="high">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "视角",
+    "definition": "讲述故事的视角，决定了叙述者知道什么以及如何向读者揭示信息",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "叙事技巧",
+    "related": ["声音", "对话", "角色弧", "叙述者"],
+    "examples": ["第一人称", "第三人称有限", "第三人称全知", "第二人称"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #e74c3c; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #e74c3c; margin: 1em 0; font-size: 1.1em; }
+    .pov-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .pov-type h3 { color: #e74c3c; margin-top: 0; }
+    .examples { background-color: #e8f4f8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+  </style>
+</head>
+<body>
+  <h1>视角</h1>
+  
+  <div class="definition">
+    <strong>定义：</strong>视角是讲述故事的角度，决定了叙述者知道什么，向读者揭示多少信息，以及读者与角色之间的情感距离。它从根本上塑造了读者如何体验叙事。
+  </div>
+
+  <h2>视角类型</h2>
+  
+  <div class="pov-type">
+    <h3>第一人称</h3>
+    <p><strong>叙述者：</strong>故事中的一个角色（使用"我"、"我的"）</p>
+    <p><strong>知识：</strong>仅限于叙述者角色的经历、想法和感受</p>
+    <p><strong>亲密度：</strong>高 - 直接获取叙述者的思想和情感</p>
+    <p><strong>例子：</strong>《杀死一只知更鸟》（Scout）、《麦田里的守望者》（Holden）、《消失的爱人》（Nick/Amy）</p>
+    <p><strong>最适合：</strong>以角色为驱动的故事、不可靠叙述者、亲密的心理探索</p>
+  </div>
+
+  <div class="pov-type">
+    <h3>第三人称有限</h3>
+    <p><strong>叙述者：</strong>专注于一个角色的外部叙述者（使用"他"、"她"、"他们"）</p>
+    <p><strong>知识：</strong>限于一个角色的视角、思想和经历</p>
+    <p><strong>亲密度：</strong>中高 - 接近一个角色同时保持叙事距离</p>
+    <p><strong>例子：</strong>《哈利·波特》系列、《饥饿游戏》、《傲慢与偏见》</p>
+    <p><strong>最适合：</strong>角色发展、保持神秘感、聚焦讲述</p>
+  </div>
+
+  <div class="pov-type">
+    <h3>第三人称全知</h3>
+    <p><strong>叙述者：</strong>无所不知的外部叙述者（使用"他"、"她"、"他们"）</p>
+    <p><strong>知识：</strong>无限 - 可以获取所有角色的思想、感受和背景信息</p>
+    <p><strong>亲密度：</strong>可变 - 可以在不同角色的经历中放大和缩小</p>
+    <p><strong>例子：</strong>《指环王》、《战争与和平》、《沙丘》</p>
+    <p><strong>最适合：</strong>史诗故事、多条情节线、复杂的世界构建</p>
+  </div>
+
+  <div class="pov-type">
+    <h3>第二人称</h3>
+    <p><strong>叙述者：</strong>直接称呼读者（使用"你"、"你的"）</p>
+    <p><strong>知识：</strong>可变 - 通常限于"你"的经历和想法</p>
+    <p><strong>亲密度：</strong>独特 - 创造直接参与感但可能感觉疏远</p>
+    <p><strong>例子：</strong>《灯火通明，大城市》、自选冒险书、一些实验性小说</p>
+    <p><strong>最适合：</strong>实验性叙事、互动小说、特定的氛围效果</p>
+  </div>
+
+  <h2>视角考虑因素</h2>
+  <ul>
+    <li><strong>信息控制：</strong>叙述者能知道和揭示什么？</li>
+    <li><strong>情感距离：</strong>读者应该与角色感觉多亲近？</li>
+    <li><strong>可靠性：</strong>叙述者是值得信任还是有偏见？</li>
+    <li><strong>一致性：</strong>在整个过程中保持所选视角</li>
+    <li><strong>声音一致：</strong>视角如何影响叙事声音和风格</li>
+  </ul>
+
+  <div class="examples">
+    <h3>文学例子分析</h3>
+    <p><strong>简·奥斯汀（《傲慢与偏见》）：</strong>通过伊丽莎白的视角的第三人称有限创造戏剧性讽刺和角色发展</p>
+    <p><strong>吉莉安·弗林（《消失的爱人》）：</strong>交替的第一人称揭示真相的不同版本</p>
+    <p><strong>J.R.R. 托尔金（《指环王》）：</strong>第三人称全知允许史诗般的范围和多角色弧线</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>AI提示示例</h3>
+    <p><strong>第一人称：</strong>"从一个开始怀疑自己对犯罪记忆的侦探视角写一个场景。"</p>
+    <p><strong>第三人称有限：</strong>"通过莎拉的眼睛讲述她发现好友背叛的故事，只展示她能看到和感受到的。"</p>
+    <p><strong>第三人称全知：</strong>"写一个家庭晚餐场景，每个角色都有秘密，揭示所有隐藏的想法。"</p>
+    <p><strong>转换视角：</strong>"从三个不同角色的视角重述同一对话，展示感知如何塑造现实。"</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>对AI模型</h3>
+    <p>处理视角时：严格保持所选视角的限制一致性。考虑叙述者能够实际知道、看到或理解什么。使用视角控制节奏和信息揭示。记住视角会影响<a href="voice.html" class="concept-link">声音</a> - 第一人称倾向于更个人化的语言，而全知视角允许更广泛、更正式的叙述。</p>
+  </div>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>塑造：</strong><a href="voice.html" class="concept-link">声音</a> - 视角直接影响叙事声音和语调</p>
+    <p><strong>控制：</strong><a href="conflict.html" class="concept-link">冲突</a>和<a href="theme.html" class="concept-link">主题</a>的信息揭示</p>
+    <p><strong>影响：</strong><a href="character_arc.html" class="concept-link">角色弧</a> - 视角决定如何揭示角色发展</p>
+    <p><strong>影响：</strong><a href="dialogue.html" class="concept-link">对话</a> - 视角影响对话的呈现和解释方式</p>
+    <p><strong>互动：</strong><a href="setting.html" class="concept-link">场景</a> - 视角决定如何感知和描述环境</p>
+  </div>
+
+  <h2>写作技巧</h2>
+  <p><strong>保持一致：</strong>不要通过揭示叙述者不可能知道的信息违反视角限制。</p>
+  <p><strong>利用视角制造悬念：</strong>通过视角限制自然地保留信息。</p>
+  <p><strong>匹配声音与视角：</strong>确保叙事声音符合所选视角。</p>
+  <p><strong>考虑读者认同：</strong>基于读者应该与哪个角色最强烈联系来选择视角。</p>
+
+  <div class="meta-info">
+    <p><strong>类别：</strong>叙事技巧 > 风格与声音</p>
+    <p><strong>复杂度：</strong>中级</p>
+    <p><strong>AI相关性：</strong>高 - 对维持叙事一致性和控制信息流至关重要</p>
+    <p><strong>相关概念：</strong> 
+      <a href="voice.html">声音</a> • 
+      <a href="dialogue.html">对话</a> • 
+      <a href="character_arc.html">角色弧</a> • 
+      <a href="conflict.html">冲突</a> • 
+      <a href="theme.html">主题</a>
+    </p>
+  </div>
+</body>
+</html>

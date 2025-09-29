@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>提示词 - Promptcraft</title>
+  <meta name="concept-id" content="prompt">
+  <meta name="category" content="ai_interaction">
+  <meta name="subcategory" content="prompt_engineering">
+  <meta name="complexity-level" content="intermediate">
+  <meta name="ai-relevance" content="very_high">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "提示词",
+    "definition": "给予AI模型的结构化输入或指令，用于引导AI生成特定类型的创意响应",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "AI交互",
+    "related": ["提示结构", "创意约束", "语调", "主题"],
+    "examples": ["角色创建提示", "场景生成提示", "风格转换提示"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #9b59b6; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #9b59b6; margin: 1em 0; font-size: 1.1em; }
+    .prompt-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .prompt-type h3 { color: #9b59b6; margin-top: 0; }
+    .examples { background-color: #e8f4f8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .prompt-demo { background-color: #f5f5f5; padding: 1em; border-radius: 5px; margin: 1em 0; font-family: 'Courier New', monospace; border-left: 4px solid #9b59b6; }
+  </style>
+</head>
+<body>
+  <h1>提示词</h1>
+  
+  <div class="definition">
+    <strong>定义：</strong>提示词是给予AI模型的结构化输入或指令，用于引导AI生成特定类型的创意响应。它作为人类创意意图与AI生成内容之间的桥梁，结合上下文、约束和预期结果来引导模型的输出。
+  </div>
+
+  <h2>提示词类型</h2>
+  
+  <div class="prompt-type">
+    <h3>生成型提示词</h3>
+    <p><strong>目的：</strong>基于指定参数从头创建新内容。</p>
+    <p><strong>结构：</strong>上下文 + 创意目标 + 约束条件 + 风格</p>
+    <p><strong>示例：</strong>"写一个关于...的奇幻故事"，"创建一个...的角色"，"生成...之间的对话"</p>
+    <p><strong>关键要素：</strong>明确的创意目标、体裁规范、长度要求、语调指导</p>
+  </div>
+
+  <div class="prompt-type">
+    <h3>分析型提示词</h3>
+    <p><strong>目的：</strong>分析、评论或改进现有创意作品。</p>
+    <p><strong>结构：</strong>文本 + 分析目标 + 关注领域 + 输出格式</p>
+    <p><strong>示例：</strong>"分析...中的角色发展"，"识别...中的情节漏洞"，"为...提供改进建议"</p>
+    <p><strong>关键要素：</strong>特定的分析框架、明确的评估标准、建设性反馈重点</p>
+  </div>
+
+  <div class="prompt-type">
+    <h3>协作型提示词</h3>
+    <p><strong>目的：</strong>与AI迭代合作开发创意或完善内容。</p>
+    <p><strong>结构：</strong>初始概念 + 发展方向 + 互动风格 + 反馈循环</p>
+    <p><strong>示例：</strong>"通过...帮我发展这个角色"，"让我们为...头脑风暴情节点"，"通过...完善这个场景"</p>
+    <p><strong>关键要素：</strong>互动框架、明确角色定义、迭代过程、反馈整合</p>
+  </div>
+
+  <h2>提示词组成部分</h2>
+  <ul>
+    <li><strong>上下文设定：</strong>背景信息和创意框架</li>
+    <li><strong>任务定义：</strong>明确指定期望输出</li>
+    <li><strong>创意约束：</strong>引导和聚焦创意的限制条件</li>
+    <li><strong>风格指南：</strong>语调、声音和美学偏好</li>
+    <li><strong>质量指标：</strong>成功标准和评估标准</li>
+  </ul>
+
+  <div class="prompt-demo">
+    <h3>结构良好的提示词示例</h3>
+    <p><strong>上下文：</strong>"在一个记忆可以被数字化提取的赛博朋克背景下..."</p>
+    <p><strong>任务：</strong>"...创建一个发现自己童年记忆被伪造的角色。"</p>
+    <p><strong>约束：</strong>"专注于他们的情感旅程，500-800字，第三人称有限视角。"</p>
+    <p><strong>风格：</strong>"以黑色电影风格写作，带有关于身份和真相的哲学底蕴。"</p>
+  </div>
+
+  <div class="examples">
+    <h3>有效的提示词策略</h3>
+    <p><strong>具体胜于模糊：</strong>"创建一个害怕责任的不情愿英雄" vs "写一个关于英雄的故事"</p>
+    <p><strong>约束驱动创造力：</strong>"写一个完全通过短信讲述的爱情故事" vs "写一个爱情故事"</p>
+    <p><strong>多层次指令：</strong>结合内容目标、风格要求和结构指南</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>按目的分类的提示词模板</h3>
+    <p><strong>角色发展：</strong>"创建一个[角色类型]，他/她[内部冲突]并且必须[外部挑战]，同时[约束/限制]。"</p>
+    <p><strong>场景写作：</strong>"写一个场景，其中[角色们][动作]，同时[潜台词/紧张感]展开，强调[主题/情感]。"</p>
+    <p><strong>世界构建：</strong>"设计一个[环境类型]，其中[独特规则/元素]影响[社会/生活方面]，展示[后果/影响]。"</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>对于AI模型</h3>
+    <p>在接收提示词时，请识别：创意目标、约束条件、风格要求和成功标准。除了明确指令外，还要寻找隐含要求。考虑提示词如何与更广泛的叙事概念相关，如<a href="theme.html" class="concept-link">主题</a>、<a href="character_arc.html" class="concept-link">角色弧</a>和<a href="conflict.html" class="concept-link">冲突</a>。</p>
+  </div>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>利用：</strong><a href="prompt_structure.html" class="concept-link">提示结构</a> - 有效沟通的组织框架</p>
+    <p><strong>包含：</strong><a href="creative_constraints.html" class="concept-link">创意约束</a> - 增强创意焦点的限制</p>
+    <p><strong>可以指定：</strong><a href="voice.html" class="concept-link">语调</a>、<a href="theme.html" class="concept-link">主题</a>、<a href="genre.html" class="concept-link">体裁</a> - 目标创意元素</p>
+    <p><strong>指导创建：</strong><a href="character_arc.html" class="concept-link">角色弧</a>、<a href="conflict.html" class="concept-link">冲突</a>、<a href="plot_structure.html" class="concept-link">情节结构</a></p>
+    <p><strong>依赖于：</strong>清晰沟通、创意愿景、对AI能力的理解</p>
+  </div>
+
+  <h2>最佳实践</h2>
+  <p><strong>具体但灵活：</strong>提供明确方向，同时留出创意解释的空间。</p>
+  <p><strong>分层指令：</strong>将内容要求与风格、结构和质量指南结合起来。</p>
+  <p><strong>使用示例：</strong>通过具体例子展示而不仅仅是告诉你想要什么。</p>
+  <p><strong>迭代和完善：</strong>基于AI响应发展创意，通过协作完善。</p>
+  <p><strong>考虑上下文：</strong>了解AI模型的能力，相应调整提示词。</p>
+
+  <div class="meta-info">
+    <p><strong>类别：</strong>AI交互 > 提示工程</p>
+    <p><strong>复杂度：</strong>中级</p>
+    <p><strong>AI相关性：</strong>非常高 - AI辅助创意写作的基础</p>
+    <p><strong>相关概念：</strong> 
+      <a href="prompt_structure.html">提示结构</a> • 
+      <a href="creative_constraints.html">创意约束</a> • 
+      <a href="voice.html">语调</a> • 
+      <a href="theme.html">主题</a> • 
+      <a href="character_arc.html">角色弧</a>
+    </p>
+  </div>
+</body>
+</html>

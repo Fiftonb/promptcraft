@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>角色动机 - Promptcraft</title>
+  <meta name="concept-id" content="character_motivation">
+  <meta name="category" content="character_development">
+  <meta name="subcategory" content="character_dynamics">
+  <meta name="complexity-level" content="intermediate">
+  <meta name="ai-relevance" content="very-high">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "角色动机",
+    "definition": "推动角色在故事中行动和做出决定的潜在心理驱动力、欲望、需求和目标",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "角色发展",
+    "related": ["角色弧", "冲突", "目标", "内心冲突", "背景故事"],
+    "examples": ["复仇", "爱情", "生存", "救赎", "权力", "自由"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #e74c3c; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #e74c3c; margin: 1em 0; font-size: 1.1em; }
+    .motivation-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .motivation-type h3 { color: #e74c3c; margin-top: 0; }
+    .examples { background-color: #fdf2f2; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .hierarchy-box { background-color: #fff8e1; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #ffc107; }
+    .warning-box { background-color: #ffebee; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #ff5722; }
+  </style>
+</head>
+<body>
+  <h1>角色动机</h1>
+  
+  <div class="definition">
+    <strong>定义：</strong>角色动机包含了推动角色在故事中行动和做出决定的潜在心理驱动力、欲望、需求和目标。它是角色行为的引擎，不仅解释了角色做了什么，还解释了他们为什么这样做，使他们的行动可信，他们的旅程引人入胜。
+  </div>
+
+  <div class="hierarchy-box">
+    <h3>动机层次结构</h3>
+    <p><strong>表层目标：</strong>角色表面上说他们想要的（通常是有意识的）</p>
+    <p><strong>深层欲望：</strong>角色真正需要的（通常是无意识的）</p>
+    <p><strong>核心驱动力：</strong>推动所有行为的基本心理需求</p>
+    <p><em>这些层次之间的张力创造了内心冲突和角色复杂性。</em></p>
+  </div>
+
+  <h2>角色动机的类型</h2>
+  
+  <div class="motivation-type">
+    <h3>外部动机（想要）</h3>
+    <p><strong>描述：</strong>推动情节发展的有意识、具体的目标。这些通常是故事表面上的内容。</p>
+    <p><strong>特点：</strong>具体、可衡量、情节驱动、通常聚焦于障碍</p>
+    <p><strong>例子：</strong>寻找宝藏、赢得比赛、解决谋杀案、拯救城市、复仇</p>
+    <p><strong>功能：</strong>提供明确的故事方向和可衡量的进展</p>
+  </div>
+
+  <div class="motivation-type">
+    <h3>内部动机（需要）</h3>
+    <p><strong>描述：</strong>推动角色成长的深层心理或情感需求。故事开始时通常是无意识的。</p>
+    <p><strong>特点：</strong>抽象、情感化、成长导向、通常聚焦于自我意识</p>
+    <p><strong>例子：</strong>被接受的需求、克服恐惧、学会信任、找到自我价值、承担责任</p>
+    <p><strong>功能：</strong>创造角色弧和主题共鸣</p>
+  </div>
+
+  <div class="motivation-type">
+    <h3>情境动机</h3>
+    <p><strong>描述：</strong>对当前环境的即时反应，通常基于生存或反应。</p>
+    <p><strong>特点：</strong>临时性、反应性、依赖于环境、通常是本能的</p>
+    <p><strong>例子：</strong>逃离危险、保护所爱之人、应对威胁、抓住机会</p>
+    <p><strong>功能：</strong>推动即时行动并创造紧张感</p>
+  </div>
+
+  <div class="motivation-type">
+    <h3>背景故事动机</h3>
+    <p><strong>描述：</strong>源于过去经历、创伤或塑造当前行为的重要事件的驱动力。</p>
+    <p><strong>特点：</strong>历史性、通常无意识、形成模式、情感强烈</p>
+    <p><strong>例子：</strong>因童年忽视而证明自我价值、背叛后避免亲密关系、经历无力感后寻求控制</p>
+    <p><strong>功能：</strong>解释角色心理和行为模式</p>
+  </div>
+
+  <h2>不同角色类型中的动机</h2>
+  <div class="examples">
+    <h3>经典动机模式</h3>
+    <p><strong>英雄：</strong>外部目标（拯救世界）+ 内部需求（寻找勇气/自我价值）</p>
+    <p><strong>反派：</strong>扭曲的动机，手段不能证明目的正当（通过破坏获取力量）</p>
+    <p><strong>导师：</strong>利他的动机（引导他人）通常掩盖个人需求（救赎）</p>
+    <p><strong>反英雄：</strong>自私的外部目标意外地服务于更大的利益</p>
+    <p><strong>悲剧英雄：</strong>崇高的动机被致命缺陷或环境所破坏</p>
+  </div>
+
+  <h2>文学例子分析</h2>
+  <div class="examples">
+    <h3>文学作品中的复杂动机</h3>
+    <p><strong>哈姆雷特：</strong>外部：为父报仇 / 内部：克服犹豫不决和道德瘫痪</p>
+    <p><strong>伊丽莎白·班内特：</strong>外部：寻找合适的婚姻 / 内部：克服偏见和骄傲</p>
+    <p><strong>盖茨比：</strong>外部：赢回黛西 / 内部：逃离过去，实现不可能的梦想</p>
+    <p><strong>沃尔特·怀特：</strong>外部：为家人提供保障 / 内部：彰显权力，满足自我</p>
+    <p><strong>凯特尼斯·伊夫狄恩：</strong>外部：在游戏中生存 / 内部：保护所爱之人同时保持人性</p>
+  </div>
+
+  <div class="warning-box">
+    <h3>常见的动机陷阱</h3>
+    <p><strong>泛泛的动机：</strong>"拯救世界"而没有个人利害关系</p>
+    <p><strong>不明确的动机：</strong>角色行动与所述目标不一致</p>
+    <p><strong>静态动机：</strong>驱动力在整个故事中从不演变或深化</p>
+    <p><strong>矛盾的动机：</strong>多种驱动力没有创造有意义的冲突</p>
+    <p><strong>弱动机：</strong>利害关系太低，无法证明角色的极端行动合理</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>AI提示示例</h3>
+    <p><strong>层次动机：</strong>"创造一个想成为著名厨师（外部）但实际上需要证明自己值得父亲尊重（内部）的角色。"</p>
+    <p><strong>冲突驱动：</strong>"塑造一个正义感与保护腐败搭档的需求相冲突的侦探。"</p>
+    <p><strong>隐藏动机：</strong>"写一个声称帮助他人但实际上是为了减轻自己内疚感的人。"</p>
+    <p><strong>演变动机：</strong>"展示一个角色的动机如何在故事过程中从复仇转变为救赎。"</p>
+    <p><strong>背景驱动：</strong>"创造一个因童年被遗弃而成为过度保护型父母的角色。"</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>对AI模型</h3>
+    <p>创建角色动机时，请问：角色想要什么？他们需要什么？他们害怕什么？过去的经历如何塑造当前行为？确保外部目标服务于内部需求，动机既创造前进动力又产生内部冲突。最好的动机是具体的、个人的，并且有明确的利害关系。记住，角色可能并不完全意识到他们最深层的动机。</p>
+  </div>
+
+  <h2>构建可信的动机</h2>
+  <p><strong>使其个人化：</strong>将动机与特定经历、关系或恐惧联系起来。</p>
+  <p><strong>创造利害关系：</strong>角色必须有有意义的得失。</p>
+  <p><strong>层次复杂性：</strong>结合可能相互冲突的多层次动机。</p>
+  <p><strong>展示演变：</strong>动机应在整个故事中深化、转变或受到挑战。</p>
+  <p><strong>植根于情感：</strong>最强烈的动机源于强烈的感情。</p>
+  <p><strong>测试一致性：</strong>每个主要角色行动都应追溯到动机。</p>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>驱动：</strong> <a href="character_arc.html" class="concept-link">角色弧</a> - 动机为角色转变创造基础</p>
+    <p><strong>推动：</strong> <a href="conflict.html" class="concept-link">冲突</a> - 角色动机创造并维持故事冲突</p>
+    <p><strong>揭示：</strong> <a href="theme.html" class="concept-link">主题</a> - 角色驱动力通常体现故事主题</p>
+    <p><strong>通过表达：</strong> <a href="dialogue.html" class="concept-link">对话</a> - 角色说什么和不说什么揭示动机</p>
+    <p><strong>塑造：</strong> <a href="protagonist.html" class="concept-link">主角</a> - 主角的动机驱动整个故事</p>
+    <p><strong>对抗：</strong> <a href="antagonist.html" class="concept-link">反派</a> - 反派动机与主角目标冲突</p>
+  </div>
+
+  <h2>动机与故事结构</h2>
+  <p><strong>第一幕：</strong>建立角色的表层动机并暗示更深层次的需求</p>
+  <p><strong>第二幕：</strong>测试和复杂化动机，揭示内部冲突</p>
+  <p><strong>第三幕：</strong>迫使角色在竞争动机之间做出选择，实现成长</p>
+  <p><strong>贯穿始终：</strong>使用障碍来测试动机的强度和真实性</p>
+
+  <div class="meta-info">
+    <p><strong>分类：</strong> 角色发展 > 角色动态</p>
+    <p><strong>复杂度：</strong> 中级</p>
+    <p><strong>AI相关性：</strong> 非常高 - 对创造可信、引人入胜的角色至关重要</p>
+    <p><strong>相关概念：</strong> 
+      <a href="character_arc.html">角色弧</a> • 
+      <a href="conflict.html">冲突</a> • 
+      <a href="protagonist.html">主角</a> • 
+      <a href="antagonist.html">反派</a> • 
+      <a href="theme.html">主题</a>
+    </p>
+  </div>
+</body>
+</html>

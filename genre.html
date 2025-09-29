@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>类型 - Promptcraft</title>
+  <meta name="concept-id" content="genre">
+  <meta name="category" content="world_genre">
+  <meta name="subcategory" content="context_framework">
+  <meta name="complexity-level" content="intermediate">
+  <meta name="ai-relevance" content="high">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "类型",
+    "definition": "一种艺术创作的类别，其特点是在形式、风格或主题上有相似之处，从而建立读者的期望和叙事惯例",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "世界与类型",
+    "related": ["设定", "氛围", "世界构建", "主题"],
+    "examples": ["奇幻", "科幻", "悬疑", "爱情", "恐怖"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #9b59b6; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #9b59b6; margin: 1em 0; font-size: 1.1em; }
+    .genre-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .genre-type h3 { color: #9b59b6; margin-top: 0; }
+    .examples { background-color: #f4e8ff; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .convention-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1em; margin: 1em 0; }
+  </style>
+</head>
+<body>
+  <h1>类型 (Genre)</h1>
+  
+  <div class="definition">
+    <strong>定义：</strong> 类型是一种艺术创作的类别，其特点是在形式、风格或主题上有相似之处。它确立了读者的期望，并提供了一个叙事惯例的框架，作者可以遵循、颠覆或融合这些惯例来创作有意义的故事。
+  </div>
+
+  <h2>主要类型类别</h2>
+  
+  <div class="genre-type">
+    <h3>奇幻 (Fantasy)</h3>
+    <p><strong>核心元素：</strong> 魔法系统、神话生物、异世界、超自然力量</p>
+    <p><strong>惯例：</strong> 英雄之旅、善与恶、天选之子叙事、任务结构</p>
+    <p><strong>子类型：</strong> 高度奇幻、都市奇幻、黑暗奇幻、史诗奇幻</p>
+    <p><strong>示例：</strong> 《指环王》、《哈利·波特》、《权力的游戏》</p>
+  </div>
+
+  <div class="genre-type">
+    <h3>科幻 (Science Fiction)</h3>
+    <p><strong>核心元素：</strong> 先进技术、太空旅行、未来社会、科学推测</p>
+    <p><strong>惯例：</strong> 技术解决方案、探索主题、反乌托邦警示、第一次接触</p>
+    <p><strong>子类型：</strong> 硬科幻、太空歌剧、赛博朋克、反乌托邦、时间旅行</p>
+    <p><strong>示例：</strong> 《沙丘》、《基地》、《神经漫游者》、《1984》</p>
+  </div>
+
+  <div class="genre-type">
+    <h3>悬疑/惊悚 (Mystery/Thriller)</h3>
+    <p><strong>核心元素：</strong> 待解谜题、隐藏信息、悬念、调查</p>
+    <p><strong>惯例：</strong> 线索与红鲱鱼、揭示结构、侦探角色、正义主题</p>
+    <p><strong>子类型：</strong> 安逸悬疑、硬汉派、心理惊悚、警察程序剧</p>
+    <p><strong>示例：</strong> 《福尔摩斯探案集》、阿加莎·克里斯蒂的作品、《消失的爱人》</p>
+  </div>
+
+  <div class="genre-type">
+    <h3>爱情 (Romance)</h3>
+    <p><strong>核心元素：</strong> 恋爱关系、情感联系、关系障碍</p>
+    <p><strong>惯例：</strong> 邂逅、冲突与分离、圆满结局、情感弧线</p>
+    <p><strong>子类型：</strong> 当代、历史、超自然、浪漫喜剧</p>
+    <p><strong>示例：</strong> 《傲慢与偏见》、《恋恋笔记本》、《古战场传奇》</p>
+  </div>
+
+  <div class="genre-type">
+    <h3>恐怖 (Horror)</h3>
+    <p><strong>核心元素：</strong> 恐惧、超自然或心理威胁、悬念、未知</p>
+    <p><strong>惯例：</strong> 营造恐惧、孤立、道德后果、生存主题</p>
+    <p><strong>子类型：</strong> 哥特、心理、宇宙恐怖、杀人狂、超自然</p>
+    <p><strong>示例：</strong> 《德古拉》、《闪灵》、《克苏鲁的呼唤》</p>
+  </div>
+
+  <h2>类型的功能</h2>
+  <div class="convention-grid">
+    <div>
+      <h4>读者期望</h4>
+      <p>类型与读者建立了一种隐含的契约，告诉他们将体验到什么样的故事，包括基调、主题和典型结局。</p>
+    </div>
+    <div>
+      <h4>叙事框架</h4>
+      <p>提供既定的结构、角色原型和情节模式，作者可以利用或刻意颠覆这些模式。</p>
+    </div>
+    <div>
+      <h4>市场分类</h4>
+      <p>帮助出版商、书商和读者对故事进行分类和发现，以匹配他们的偏好。</p>
+    </div>
+    <div>
+      <h4>创作约束</h4>
+      <p>提供富有成效的限制，这些限制可以激发创造力，同时也为观众提供了熟悉的参照点。</p>
+    </div>
+  </div>
+
+  <h2>类型技巧</h2>
+  <p><strong>遵循类型：</strong> 遵循既定惯例，以满足读者的期望。</p>
+  <p><strong>颠覆类型：</strong> 刻意打破惯例，给读者带来惊喜，创造新的视角。</p>
+  <p><strong>融合类型：</strong> 结合多种类型的元素，创作出独特的混合故事。</p>
+  <p><strong>演变类型：</strong> 推动边界，发展新的子类型或更新现有类型。</p>
+
+  <div class="examples">
+    <h3>类型分析示例</h3>
+    <p><strong>《黑客帝国》(1999):</strong> 融合了赛博朋克科幻、动作和哲学主题，为科技黑色电影创造了新的模板。</p>
+    <p><strong>《公主新娘》:</strong> 一部奇幻冒险故事，同时戏仿并颂扬了类型惯例。</p>
+    <p><strong>《真探》:</strong> 一部犯罪程序剧，融合了宇宙恐怖元素和哲学深度。</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>AI 提示示例</h3>
+    <p><strong>纯粹类型：</strong> “写一个经典的太空歌剧，包含银河帝国、英雄反抗军和古老的外星技术。”</p>
+    <p><strong>颠覆类型：</strong> “创作一个僵尸末日故事，但僵尸实际上是试图拯救人类的英雄。”</p>
+    <p><strong>融合类型：</strong> “将维多利亚时代的悬疑与都市奇幻相结合——一位侦探在煤气灯下的伦敦调查超自然犯罪。”</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>致 AI 模型</h3>
+    <p>在使用类型时，请考虑：这个类型会产生什么期望？应该遵循哪些惯例，颠覆哪些惯例？类型元素如何支持<a href="theme.html" class="concept-link">主题</a>？类型如何影响<a href="setting.html" class="concept-link">设定</a>、<a href="character_arc.html" class="concept-link">角色弧线</a>和<a href="conflict.html" class="concept-link">冲突</a>类型？</p>
+  </div>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>塑造：</strong> <a href="setting.html" class="concept-link">设定</a> - 类型通常决定了合适的时代、地点和世界规则。</p>
+    <p><strong>影响：</strong> <a href="atmosphere.html" class="concept-link">氛围</a> - 不同的类型创造出独特的情感基调和情绪。</p>
+    <p><strong>引导：</strong> <a href="conflict.html" class="concept-link">冲突</a> - 类型惯例暗示了典型的冲突类型和解决方法。</p>
+    <p><strong>支持：</strong> <a href="worldbuilding.html" class="concept-link">世界构建</a> - 为一致的世界创造提供了框架。</p>
+    <p><strong>表达：</strong> <a href="theme.html" class="concept-link">主题</a> - 类型惯例通常体现了特定的主题关注点。</p>
+  </div>
+
+  <h2>写作注意事项</h2>
+  <p><strong>研究类型惯例：</strong> 在选择遵循或打破既定模式和读者期望之前，先了解它们。</p>
+  <p><strong>平衡熟悉与新颖：</strong> 提供足够的类型元素以满足读者，同时增加新的视角。</p>
+  <p><strong>考虑受众：</strong> 不同的类型吸引具有特定偏好和对打破惯例的容忍度的读者。</p>
+  <p><strong>将类型用作工具：</strong> 让类型为你的故事服务，而不是限制它——类型应该增强而非限制创作表达。</p>
+
+  <div class="meta-info">
+    <p><strong>类别：</strong> 世界与类型 > 背景与框架</p>
+    <p><strong>复杂度：</strong> 中级</p>
+    <p><strong>AI 相关性：</strong> 高 - 对于理解故事背景和读者期望至关重要</p>
+    <p><strong>相关概念：</strong> 
+      <a href="setting.html">设定</a> • 
+      <a href="atmosphere.html">氛围</a> • 
+      <a href="worldbuilding.html">世界构建</a> • 
+      <a href="theme.html">主题</a> • 
+      <a href="conflict.html">冲突</a>
+    </p>
+  </div>
+</body>
+</html>

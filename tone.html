@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>语调 - Promptcraft</title>
+  <meta name="concept-id" content="tone">
+  <meta name="category" content="narrative_craft">
+  <meta name="subcategory" content="style_voice">
+  <meta name="complexity-level" content="intermediate">
+  <meta name="ai-relevance" content="high">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "语调",
+    "definition": "作者对其主题和受众创造的情感态度或氛围",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "叙事技巧",
+    "related": ["声音", "氛围", "情绪", "风格"],
+    "examples": ["讽刺的", "忧郁的", "乐观的", "不祥的", "俏皮的"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #e67e22; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #e67e22; margin: 1em 0; font-size: 1.1em; }
+    .tone-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .tone-type h3 { color: #e67e22; margin-top: 0; }
+    .examples { background-color: #fff3e0; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .tone-spectrum { display: flex; flex-wrap: wrap; gap: 0.5em; margin: 1em 0; }
+    .tone-tag { background-color: #f39c12; color: white; padding: 0.3em 0.8em; border-radius: 15px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <h1>语调</h1>
+  
+  <div class="definition">
+    <strong>定义：</strong>语调是作者对其主题和受众创造的情感态度或氛围。它反映了作者对所写内容的感受，并塑造了读者对文本的情感体验。
+  </div>
+
+  <h2>语调类型</h2>
+  
+  <div class="tone-type">
+    <h3>情感语调</h3>
+    <p><strong>特点：</strong>表达对主题明确的情感状态和感受。</p>
+    <div class="tone-spectrum">
+      <span class="tone-tag">欢快的</span>
+      <span class="tone-tag">忧郁的</span>
+      <span class="tone-tag">愤怒的</span>
+      <span class="tone-tag">怀旧的</span>
+      <span class="tone-tag">充满希望的</span>
+      <span class="tone-tag">苦涩的</span>
+    </div>
+    <p><strong>用途：</strong>与读者建立即时情感联系，为角色/情境建立同情或反感。</p>
+  </div>
+
+  <div class="tone-type">
+    <h3>知识性语调</h3>
+    <p><strong>特点：</strong>反映作者对主题的分析或哲学方法。</p>
+    <div class="tone-spectrum">
+      <span class="tone-tag">分析性的</span>
+      <span class="tone-tag">沉思的</span>
+      <span class="tone-tag">怀疑的</span>
+      <span class="tone-tag">哲学的</span>
+      <span class="tone-tag">学术的</span>
+      <span class="tone-tag">讽刺的</span>
+    </div>
+    <p><strong>用途：</strong>鼓励更深入的思考，呈现复杂的想法，挑战假设。</p>
+  </div>
+
+  <div class="tone-type">
+    <h3>氛围语调</h3>
+    <p><strong>特点：</strong>创造特定的情绪和环境感受。</p>
+    <div class="tone-spectrum">
+      <span class="tone-tag">不祥的</span>
+      <span class="tone-tag">异想天开的</span>
+      <span class="tone-tag">神秘的</span>
+      <span class="tone-tag">宁静的</span>
+      <span class="tone-tag">混乱的</span>
+      <span class="tone-tag">魔幻的</span>
+    </div>
+    <p><strong>用途：</strong>建立紧张感，确立类型期望，让读者沉浸在特定世界中。</p>
+  </div>
+
+  <h2>语调与相关概念的比较</h2>
+  <ul>
+    <li><strong>语调与声音：</strong>声音是谁在说话；语调是他们对所说内容的感受</li>
+    <li><strong>语调与情绪：</strong>语调是作者的态度；情绪是读者体验到的情感氛围</li>
+    <li><strong>语调与风格：</strong>风格是如何写作；语调是那种写作的情感品质</li>
+  </ul>
+
+  <h2>语调技巧</h2>
+  <p><strong>词语选择（措辞）：</strong>选择具有特定内涵的词语，支持你预期的语调。</p>
+  <p><strong>句子结构：</strong>短促的句子创造紧迫感；长而流畅的句子创造沉思感。</p>
+  <p><strong>意象和隐喻：</strong>使用唤起预期情感反应的感官细节和比喻。</p>
+  <p><strong>节奏和声音：</strong>语言的音乐性影响情感冲击。</p>
+
+  <div class="examples">
+    <h3>语调实例</h3>
+    <p><strong>讽刺语调：</strong>"尊敬的委员会成员们聚集在一起，讨论办公室咖啡是否应该被替换成真正像咖啡的东西这一紧急事项。"</p>
+    <p><strong>忧郁语调：</strong>"空荡的秋千在秋风中轻轻摇晃，链条发出的吱呀声为那些永不会回来的夏天唱着摇篮曲。"</p>
+    <p><strong>不祥语调：</strong>"随之而来的寂静并不平静——那是屏住呼吸的寂静，是心跳停滞的寂静，是世界等待着可怕事情发生的寂静。"</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>AI提示示例</h3>
+    <p><strong>特定语调请求：</strong>"写一个关于家庭晚餐的短篇故事，语调既怀旧又略带忧郁。"</p>
+    <p><strong>语调转变：</strong>"以乐观的语调开始，但随着角色发现真相，逐渐转向更加不祥的语调。"</p>
+    <p><strong>对比语调：</strong>"创建一段对话，其中一个角色说话带有讽刺的语调，而另一个则保持真诚的诚恳。"</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>对AI模型</h3>
+    <p>在生成特定语调的内容时：考虑每个词语选择的情感内涵。除非有意指定语调转变，否则保持一致性。使用具体的意象和感官细节来强化情感氛围。记住，语调同样影响<a href="dialogue.html" class="concept-link">对话</a>、<a href="setting.html" class="concept-link">场景</a>描述和叙事<a href="voice.html" class="concept-link">声音</a>。</p>
+  </div>
+
+  <h2>常见语调挑战</h2>
+  <p><strong>语调漂移：</strong>无意的转变使读者对作者态度感到困惑。</p>
+  <p><strong>语调-内容不匹配：</strong>情感态度与主题内容不适当匹配。</p>
+  <p><strong>过度强调：</strong>语调过于强烈，以至于压倒了故事或信息。</p>
+  <p><strong>语调不一致：</strong>不同角色或场景具有不兼容的语调，且没有叙事上的合理解释。</p>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>表达：</strong> <a href="theme.html" class="concept-link">主题</a> - 语调常常揭示作者对主题元素的观点</p>
+    <p><strong>受塑于：</strong> <a href="voice.html" class="concept-link">声音</a> - 叙事声音的个性影响语调</p>
+    <p><strong>创造：</strong> <a href="atmosphere.html" class="concept-link">氛围</a> - 语调有助于作品的整体情绪</p>
+    <p><strong>影响：</strong> <a href="dialogue.html" class="concept-link">对话</a> - 角色的言语模式反映整体语调</p>
+    <p><strong>支持：</strong> <a href="genre.html" class="concept-link">类型</a> - 语调帮助建立类型期望和惯例</p>
+    <p><strong>影响：</strong> <a href="character_arc.html" class="concept-link">角色弧</a> - 作者对角色成长的态度塑造读者的感知</p>
+  </div>
+
+  <h2>特定类型的语调考虑</h2>
+  <p><strong>恐怖：</strong>通常需要从正常到不祥的构建，使用语调创造不安。</p>
+  <p><strong>喜剧：</strong>俏皮、讽刺或嘲讽的语调，突出荒谬性。</p>
+  <p><strong>爱情：</strong>温柔、热情或渴望的语调，强调情感连接。</p>
+  <p><strong>文学小说：</strong>通常是复杂、细微的语调，反映复杂的主题。</p>
+
+  <div class="meta-info">
+    <p><strong>分类：</strong>叙事技巧 > 风格与声音</p>
+    <p><strong>复杂度：</strong>中级</p>
+    <p><strong>AI相关性：</strong>高 - 对创造情感共鸣和一致的叙事体验至关重要</p>
+    <p><strong>相关概念：</strong> 
+      <a href="voice.html">声音</a> • 
+      <a href="atmosphere.html">氛围</a> • 
+      <a href="dialogue.html">对话</a> • 
+      <a href="theme.html">主题</a> • 
+      <a href="style.html">风格</a>
+    </p>
+  </div>
+</body>
+</html>

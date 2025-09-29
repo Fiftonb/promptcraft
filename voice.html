@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>声音 - Promptcraft</title>
+  <meta name="concept-id" content="voice">
+  <meta name="category" content="narrative_craft">
+  <meta name="subcategory" content="style_and_voice">
+  <meta name="complexity-level" content="advanced">
+  <meta name="ai-relevance" content="critical">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "声音",
+    "definition": "在写作中体现出的独特风格、个性和视角，包括作者声音和角色声音",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "叙事技巧",
+    "related": ["视角", "语调", "风格", "角色弧", "对话"],
+    "examples": ["第一人称叙述者", "作者声音", "角色声音", "不可靠叙述者"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #1abc9c; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #1abc9c; margin: 1em 0; font-size: 1.1em; }
+    .voice-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .voice-type h3 { color: #1abc9c; margin-top: 0; }
+    .voice-examples { background-color: #e8f8f5; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #e8f8fd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .voice-elements { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; margin: 1em 0; }
+    .element-card { background-color: #f8f9fa; padding: 1em; border-radius: 5px; border-left: 3px solid #1abc9c; }
+    .voice-sample { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 0.5em 0; border-radius: 5px; font-style: italic; }
+  </style>
+</head>
+<body>
+  <h1>声音</h1>
+  
+  <div class="definition">
+    <strong>定义：</strong>声音是在写作中体现出的独特风格、个性和视角。它包括词汇选择、句子结构、节奏、态度以及讲述故事的独特方式。声音可以指作者的声音（作家的独特风格）或角色的声音（个别角色如何表达自己）。它使写作变得可识别和令人难忘。
+  </div>
+
+  <h2>声音的类型</h2>
+  
+  <div class="voice-type">
+    <h3>叙述声音（叙述者的声音）</h3>
+    <p><strong>功能：</strong>讲述故事的声音，与作者和角色都有所区别</p>
+    <p><strong>特征：</strong>由<a href="point_of_view.html" class="concept-link">视角</a>、可靠性、知识水平和个性决定</p>
+    <p><strong>类型：</strong></p>
+    <ul>
+      <li><strong>可靠叙述者：</strong>值得信任，准确报道事件</li>
+      <li><strong>不可靠叙述者：</strong>有偏见、有限或欺骗性的视角</li>
+      <li><strong>全知叙述者：</strong>无所不知，可以访问任何角色的思想</li>
+      <li><strong>有限叙述者：</strong>知识和视角受限</li>
+    </ul>
+  </div>
+
+  <div class="voice-type">
+    <h3>角色声音</h3>
+    <p><strong>功能：</strong>每个角色说话和思考的独特方式</p>
+    <p><strong>元素：</strong>词汇、语法、节奏、地区方言、教育水平、个性怪癖</p>
+    <p><strong>一致性规则：</strong>角色应保持其声音，除非经历重大发展</p>
+    <p><strong>声音与对话的区别：</strong>声音包括内心思想和叙述，不仅仅是口头语言</p>
+  </div>
+
+  <div class="voice-type">
+    <h3>作者声音</h3>
+    <p><strong>功能：</strong>作家跨越个别作品的独特风格</p>
+    <p><strong>识别：</strong>读者即使没有看到署名也能识别作者</p>
+    <p><strong>发展：</strong>通过在风格、主题和方法上的一致选择随时间形成</p>
+    <p><strong>例子：</strong>海明威的简洁散文、狄更斯的精细描述、奥斯汀的机智</p>
+  </div>
+
+  <h2>声音的元素</h2>
+  
+  <div class="voice-elements">
+    <div class="element-card">
+      <h4>措辞（词汇选择）</h4>
+      <p>正式与非正式、简单与复杂、现代与古老、技术与口语</p>
+    </div>
+    <div class="element-card">
+      <h4>句法（句子结构）</h4>
+      <p>短句与长句、简单与复杂语法、片段使用、平行结构</p>
+    </div>
+    <div class="element-card">
+      <h4>节奏与节奏</h4>
+      <p>快速断奏与流畅散文、变化的句子长度、使用停顿和强调</p>
+    </div>
+    <div class="element-card">
+      <h4>态度与语调</h4>
+      <p>严肃、幽默、愤世嫉俗、乐观、讽刺、敬畏、俏皮</p>
+    </div>
+    <div class="element-card">
+      <h4>视角与世界观</h4>
+      <p>声音如何看待和解释世界，他们注意什么和忽略什么</p>
+    </div>
+    <div class="element-card">
+      <h4>文化与个人背景</h4>
+      <p>教育、社会阶层、地区影响、代际标记、生活经历</p>
+    </div>
+  </div>
+
+  <div class="voice-examples">
+    <h3>声音示例与分析</h3>
+    
+    <div class="voice-sample">
+      <strong>海明威（简洁、直接）：</strong><br>
+      "太阳升起。杰克走向咖啡馆。他点了咖啡。黑咖啡。"
+      <p><em>分析：短句、极少形容词、情感含蓄</em></p>
+    </div>
+    
+    <div class="voice-sample">
+      <strong>狄更斯（精细、描述性）：</strong><br>
+      "这是最好的时代，这是最坏的时代，这是智慧的时代，这是愚蠢的时代..."
+      <p><em>分析：平行结构、矛盾对比、宏大的概括性陈述</em></p>
+    </div>
+    
+    <div class="voice-sample">
+      <strong>霍尔顿·考菲尔德（口语化、愤世嫉俗）：</strong><br>
+      "如果你真想听这件事，你可能首先想知道的是我在哪里出生，我那糟糕的童年是什么样的..."
+      <p><em>分析：对话式语调、俚语、轻蔑态度、直接称呼</em></p>
+    </div>
+    
+    <div class="voice-sample">
+      <strong>简·奥斯汀（机智、讽刺）：</strong><br>
+      "这是一个普遍承认的真理，一个有钱的单身汉，必定需要一位妻子。"
+      <p><em>分析：正式结构与微妙讽刺，通过含蓄表达社会评论</em></p>
+    </div>
+  </div>
+
+  <h2>声音发展技巧</h2>
+  
+  <p><strong>朗读：</strong>声音在朗读时应该听起来自然</p>
+  <p><strong>角色采访：</strong>了解你的角色在不同情况下会如何说话</p>
+  <p><strong>声音日记：</strong>以角色声音写日记条目以发展一致性</p>
+  <p><strong>对比练习：</strong>用不同角色声音写同一场景</p>
+  <p><strong>声音映射：</strong>记录每个角色的说话模式、词汇和怪癖</p>
+  <p><strong>情感范围：</strong>测试声音在不同情绪状态下如何变化</p>
+
+  <div class="prompt-examples">
+    <h3>AI提示示例</h3>
+    <p><strong>角色声音：</strong>"从一个使用现代俚语但对生活出奇地富有哲理的愤世嫉俗16岁少年的视角写一个场景。"</p>
+    <p><strong>不可靠叙述者：</strong>"从一个声称自己无辜但其叙述并不完全合理的人的视角讲述一个银行抢劫的故事。"</p>
+    <p><strong>独特声音：</strong>"创造一个说话简短、简洁的叙述者，只注意实用细节，从不关注情感或美。"</p>
+    <p><strong>声音演变：</strong>"展示一个角色的声音如何从苦涩和讽刺变为充满希望和开放，随着他们从创伤中痊愈。"</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>对于AI模型</h3>
+    <p>创建声音时：考虑角色的背景、教育、个性和当前情绪状态。在词汇选择、句子结构和视角上保持一致性。声音应该感觉自然并服务于故事——独特但不分散注意力。记住声音可以随<a href="character_arc.html" class="concept-link">角色发展</a>而演变，但变化应该是渐进的且有动机的。使用声音来揭示角色而不仅仅是描述他们。</p>
+  </div>
+
+  <h2>声音与体裁</h2>
+  <p><strong>文学小说：</strong>通常强调独特的艺术声音胜过情节</p>
+  <p><strong>悬疑：</strong>声音创造氛围并引导读者注意力</p>
+  <p><strong>浪漫：</strong>声音传达情感并创造亲密感</p>
+  <p><strong>恐怖：</strong>声音建立紧张和不安</p>
+  <p><strong>奇幻/科幻：</strong>声音帮助建立世界和时代</p>
+  <p><strong>历史小说：</strong>声音必须对时代感觉真实</p>
+
+  <h2>常见声音陷阱</h2>
+  <p><strong>不一致：</strong>角色声音无动机地变化</p>
+  <p><strong>过度风格化：</strong>声音变得如此独特以至于分散故事注意力</p>
+  <p><strong>作者入侵：</strong>作家的声音渗透到角色声音中</p>
+  <p><strong>刻板声音：</strong>依赖陈词滥调的说话模式</p>
+  <p><strong>所有声音相同：</strong>每个角色听起来都一样</p>
+  <p><strong>强制独特：</strong>为了与众不同而使声音怪异</p>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>由以下决定：</strong> <a href="point_of_view.html" class="concept-link">视角</a> - 视角选择影响声音可能性</p>
+    <p><strong>表达：</strong> <a href="character_arc.html" class="concept-link">角色弧</a> - 声音可以展示角色成长</p>
+    <p><strong>创造：</strong> <a href="tone.html" class="concept-link">语调</a> - 声音有助于故事的情感氛围</p>
+    <p><strong>体现于：</strong> <a href="dialogue.html" class="concept-link">对话</a> - 角色的说话模式反映他们的声音</p>
+    <p><strong>影响：</strong> <a href="pacing.html" class="concept-link">节奏</a> - 声音通过句子结构影响故事节奏</p>
+    <p><strong>支持：</strong> <a href="theme.html" class="concept-link">主题</a> - 声音可以强化主题元素</p>
+  </div>
+
+  <div class="meta-info">
+    <p><strong>类别：</strong> 叙事技巧 > 风格与声音</p>
+    <p><strong>复杂度：</strong> 高级</p>
+    <p><strong>AI相关性：</strong> 关键 - 创建可信、引人入胜的叙事的必要元素</p>
+    <p><strong>相关概念：</strong> 
+      <a href="point_of_view.html">视角</a> • 
+      <a href="dialogue.html">对话</a> • 
+      <a href="tone.html">语调</a> • 
+      <a href="character_arc.html">角色弧</a> • 
+      <a href="style.html">风格</a>
+    </p>
+  </div>
+</body>
+</html>

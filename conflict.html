@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <title>冲突 - Promptcraft</title>
+  <meta name="concept-id" content="conflict">
+  <meta name="category" content="narrative_structure">
+  <meta name="subcategory" content="foundation_elements">
+  <meta name="complexity-level" content="fundamental">
+  <meta name="ai-relevance" content="critical">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "冲突",
+    "definition": "推动叙事向前发展并创造戏剧性兴趣的核心斗争或张力",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "叙事结构",
+    "related": ["角色弧", "主题", "情节结构", "角色动机"],
+    "examples": ["人与人", "人与自我", "人与社会", "人与自然"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #e74c3c; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #e74c3c; margin: 1em 0; font-size: 1.1em; }
+    .conflict-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .conflict-type h3 { color: #e74c3c; margin-top: 0; }
+    .examples { background-color: #e8f4f8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .tension-scale { background-color: #ffeaa7; padding: 1em; border-radius: 5px; margin: 1em 0; }
+  </style>
+</head>
+<body>
+  <h1>冲突</h1>
+  
+  <div class="definition">
+    <strong>定义：</strong>冲突是推动叙事向前发展并创造戏剧性兴趣的核心斗争、张力或对立。它代表阻止角色轻易实现目标的力量，产生讲述引人入胜故事所必需的摩擦。
+  </div>
+
+  <h2>冲突类型</h2>
+  
+  <div class="conflict-type">
+    <h3>人与人（外部）</h3>
+    <p><strong>性质：</strong>具有冲突目标、价值观或欲望的角色之间的直接对立。</p>
+    <p><strong>功能：</strong>通过人际斗争创造即时的戏剧性张力和明确的利害关系。</p>
+    <p><strong>例子：</strong>哈利·波特对伏地魔、夏洛克·福尔摩斯对莫里亚蒂、伊丽莎白·班纳特对达西先生（最初）</p>
+    <p><strong>关键要素：</strong>对立动机、明确的反派、外部障碍、人际关系动态</p>
+  </div>
+
+  <div class="conflict-type">
+    <h3>人与自我（内部）</h3>
+    <p><strong>性质：</strong>角色内心、心灵或道德指南针中的内部斗争。</p>
+    <p><strong>功能：</strong>推动角色发展，探索心理深度和道德复杂性。</p>
+    <p><strong>例子：</strong>哈姆雷特的优柔寡断、杰基尔的双重性格、拉斯科尔尼科夫的内疚（《罪与罚》）</p>
+    <p><strong>关键要素：</strong>内部矛盾、道德困境、心理张力、自我怀疑</p>
+  </div>
+
+  <div class="conflict-type">
+    <h3>人与社会（社会性）</h3>
+    <p><strong>性质：</strong>个人对抗社会规范、制度或集体期望。</p>
+    <p><strong>功能：</strong>探索从众、正义以及个人权利与集体利益的主题。</p>
+    <p><strong>例子：</strong>温斯顿·史密斯对抗老大哥（《1984》）、阿蒂克斯·芬奇对抗种族主义（《杀死一只知更鸟》）</p>
+    <p><strong>关键要素：</strong>社会压力、制度权力、道德勇气、系统性对立</p>
+  </div>
+
+  <div class="conflict-type">
+    <h3>人与自然（环境）</h3>
+    <p><strong>性质：</strong>角色与自然力量、灾难或环境挑战的斗争。</p>
+    <p><strong>功能：</strong>考验人类的韧性，探索生存主题和人类与自然的关系。</p>
+    <p><strong>例子：</strong>《老人与海》、《荒野生存》、《少年派的奇幻漂流》、《完美风暴》</p>
+    <p><strong>关键要素：</strong>自然障碍、生存本能、人类脆弱性、环境力量</p>
+  </div>
+
+  <div class="conflict-type">
+    <h3>人与技术/超自然</h3>
+    <p><strong>性质：</strong>角色面对人工智能、超自然力量或技术系统。</p>
+    <p><strong>功能：</strong>探索进步、控制和人类理解极限的主题。</p>
+    <p><strong>例子：</strong>HAL 9000对抗船员（《2001太空漫游》）、驱魔师对抗恶魔、《终结者》系列</p>
+    <p><strong>关键要素：</strong>未知力量、技术威胁、超自然元素、人类能动性</p>
+  </div>
+
+  <h2>冲突在叙事中的功能</h2>
+  <ul>
+    <li><strong>情节引擎：</strong>通过创造必须克服的障碍推动故事前进</li>
+    <li><strong>角色揭示器：</strong>迫使角色做出揭示其真实本性的选择</li>
+    <li><strong>张力创造者：</strong>通过不确定性和利害关系维持读者参与</li>
+    <li><strong>主题载体：</strong>体现并探索故事的核心思想和信息</li>
+    <li><strong>变化催化剂：</strong>促使角色成长、适应或转变</li>
+  </ul>
+
+  <div class="tension-scale">
+    <h3>冲突强度级别</h3>
+    <p><strong>微妙张力：</strong>潜在分歧、未说出口的冲突、暗流涌动的情绪</p>
+    <p><strong>积极对抗：</strong>直接对抗、竞争目标、可见的斗争</p>
+    <p><strong>危机点：</strong>最大张力、决定性时刻、孤注一掷的利害关系</p>
+    <p><strong>解决：</strong>冲突结束、新平衡、情况改变</p>
+  </div>
+
+  <div class="examples">
+    <h3>文学例子分析</h3>
+    <p><strong>《罗密欧与朱丽叶》：</strong>多重冲突 - 恋人对抗敌对家族（人与社会）、激情对抗责任（人与自我）</p>
+    <p><strong>《饥饿游戏》：</strong>凯特尼斯对抗其他贡品（人与人）、对抗国会（人与社会）、对抗道德选择（人与自我）</p>
+    <p><strong>《白鲸记》：</strong>亚哈船长对抗鲸鱼（人与自然）、对抗自己的执念（人与自我）、对抗船员的担忧（人与社会）</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>AI提示示例</h3>
+    <p><strong>内部冲突：</strong>"写一个关于一位外科医生必须为杀死自己孩子的醉酒司机做手术的故事。"</p>
+    <p><strong>社会冲突：</strong>"创作一个故事，讲述一名举报人不顾个人代价揭露自己公司腐败的经历。"</p>
+    <p><strong>环境冲突：</strong>"开发一个关于火山爆发幸存者试图到达安全地带的叙事。"</p>
+    <p><strong>多重冲突：</strong>"写一个结合家庭忠诚（内部）、企业压力（社会）和自然灾害（环境）的故事。"</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>对于AI模型</h3>
+    <p>在生成冲突时，请考虑：角色想要什么？什么阻止他们得到它？这个障碍如何反映更大的主题？确保冲突有意义，适当升级，并与<a href="character_motivation.html" class="concept-link">角色动机</a>相连。为增加复杂性可叠加多种冲突类型，但保持对核心斗争的清晰认识。</p>
+  </div>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>驱动：</strong><a href="character_arc.html" class="concept-link">角色弧</a> - 冲突促使角色成长和转变</p>
+    <p><strong>体现：</strong><a href="theme.html" class="concept-link">主题</a> - 冲突的性质常常反映故事的核心信息</p>
+    <p><strong>构建：</strong><a href="plot_structure.html" class="concept-link">情节结构</a> - 冲突升级创造叙事节奏和转折点</p>
+    <p><strong>需要：</strong><a href="character_motivation.html" class="concept-link">角色动机</a> - 明确的动机使冲突有意义且可信</p>
+    <p><strong>通过以下表达：</strong><a href="dialogue.html" class="concept-link">对话</a>、<a href="voice.html" class="concept-link">声音</a> - 冲突体现在角色的言谈和思考方式中</p>
+    <p><strong>情境化：</strong><a href="setting.html" class="concept-link">场景设置</a> - 环境可以是冲突的来源或影响其性质</p>
+  </div>
+
+  <h2>写作技巧</h2>
+  <p><strong>逐渐升级：</strong>通过越来越困难的障碍建立张力，而非持续的高强度。</p>
+  <p><strong>使其个人化：</strong>将外部冲突与角色的内部斗争和最深恐惧联系起来。</p>
+  <p><strong>变换冲突类型：</strong>结合不同冲突类别创造层次丰富、复杂的叙事。</p>
+  <p><strong>建立明确的利害关系：</strong>确保读者理解角色可能获得或失去什么。</p>
+  <p><strong>提供有价值的对立：</strong>使障碍足够具有挑战性，需要真正的努力和成长。</p>
+
+  <div class="meta-info">
+    <p><strong>类别：</strong>叙事结构 > 基础元素</p>
+    <p><strong>复杂度级别：</strong>基础</p>
+    <p><strong>AI相关性：</strong>关键 - 生成任何引人入胜的叙事的必要条件</p>
+    <p><strong>相关概念：</strong> 
+      <a href="character_arc.html">角色弧</a> • 
+      <a href="theme.html">主题</a> • 
+      <a href="character_motivation.html">角色动机</a> • 
+      <a href="plot_structure.html">情节结构</a> • 
+      <a href="protagonist.html">主角</a> • 
+      <a href="antagonist.html">反派</a>
+    </p>
+  </div>
+</body>
+</html>

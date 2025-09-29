@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>氛围 - Promptcraft</title>
+  <meta name="concept-id" content="atmosphere">
+  <meta name="category" content="world_genre">
+  <meta name="subcategory" content="context_framework">
+  <meta name="complexity-level" content="intermediate">
+  <meta name="ai-relevance" content="high">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "氛围",
+    "definition": "贯穿故事的情感基调或氛围，通过环境、意象、措辞和节奏的结合，唤起读者特定的情感体验。",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Promptcraft 写作概念"
+    },
+    "broader": "世界与类型",
+    "related": ["环境", "叙述声音", "类型", "主题", "节奏"],
+    "examples": ["哥特式恐惧", "温馨舒适", "黑色犬儒", "史诗宏伟"]
+  }
+  </script>
+  
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 2em auto; line-height: 1.6; color: #333; padding: 0 2em; }
+    h1 { font-size: 2.2em; color: #2c3e50; border-bottom: 3px solid #8e44ad; padding-bottom: 0.5em; }
+    h2 { color: #34495e; margin-top: 2em; }
+    .definition { background-color: #f8f9fa; padding: 1.5em; border-left: 4px solid #8e44ad; margin: 1em 0; font-size: 1.1em; }
+    .atmosphere-type { background-color: #fff; border: 1px solid #ddd; padding: 1em; margin: 1em 0; border-radius: 5px; }
+    .atmosphere-type h3 { color: #8e44ad; margin-top: 0; }
+    .examples { background-color: #f3e8ff; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .prompt-examples { background-color: #f0f8e8; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .relationships { background-color: #fff3cd; padding: 1em; border-radius: 5px; margin: 1em 0; }
+    .meta-info { font-size: 0.9em; color: #666; border-top: 1px solid #eee; padding-top: 1em; margin-top: 2em; }
+    a { color: #3498db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .concept-link { background-color: #ecf0f1; padding: 0.3em 0.6em; border-radius: 3px; margin: 0 0.2em; }
+    .ai-note { background-color: #e3f2fd; padding: 1em; border-radius: 5px; margin: 1em 0; border-left: 4px solid #2196f3; }
+    .technique-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1em; margin: 1em 0; }
+    .technique-card { background-color: #fafafa; padding: 1em; border-radius: 5px; border-left: 3px solid #8e44ad; }
+  </style>
+</head>
+<body>
+  <h1>氛围</h1>
+  
+  <div class="definition">
+    <strong>定义：</strong>氛围是贯穿故事的情感基调，通过有意识地结合环境细节、意象、用词和节奏，唤起读者特定的情感和心理反应。
+  </div>
+
+  <h2>氛围类型</h2>
+  
+  <div class="atmosphere-type">
+    <h3>哥特/黑暗</h3>
+    <p><strong>情感基调：</strong>恐惧、不安、预感、忧郁</p>
+    <p><strong>关键元素：</strong>阴影、腐朽、孤立、古老建筑、风暴</p>
+    <p><strong>语言选择：</strong>重辅音、长句、古老词汇、阴森意象</p>
+    <p><strong>示例：</strong>爱伦·坡的故事、《德古拉》、《简·爱》的桑菲尔德庄园</p>
+  </div>
+
+  <div class="atmosphere-type">
+    <h3>温馨/舒适</h3>
+    <p><strong>情感基调：</strong>温暖、安全、满足、怀旧</p>
+    <p><strong>关键元素：</strong>壁炉、柔和灯光、熟悉空间、季节细节</p>
+    <p><strong>语言选择：</strong>柔和辅音、流畅节奏、感官舒适词汇</p>
+    <p><strong>示例：</strong>夏尔场景、温馨推理小说、家庭小说</p>
+  </div>
+
+  <div class="atmosphere-type">
+    <h3>黑色/犬儒</h3>
+    <p><strong>情感基调：</strong>犬儒、道德模糊、都市疏离、宿命感</p>
+    <p><strong>关键元素：</strong>雨、霓虹灯、烟雾、城市衰败、强烈对比</p>
+    <p><strong>语言选择：</strong>简短句子、硬辅音、街头俚语</p>
+    <p><strong>示例：</strong>雷蒙德·钱德勒小说、《银翼杀手》、《罪恶之城》</p>
+  </div>
+
+  <div class="atmosphere-type">
+    <h3>史诗/英雄</h3>
+    <p><strong>情感基调：</strong>宏伟、激励、高贵、辽阔</p>
+    <p><strong>关键元素：</strong>广阔景观、古老遗迹、天体意象</p>
+    <p><strong>语言选择：</strong>高雅用词、韵律散文、高贵术语</p>
+    <p><strong>示例：</strong>《指环王》、《星球大战》、古典史诗</p>
+  </div>
+
+  <div class="atmosphere-type">
+    <h3>超现实/梦幻</h3>
+    <p><strong>情感基调：</strong>迷失、惊奇、不安、着迷</p>
+    <p><strong>关键元素：</strong>不可能的几何、流动现实、象征性意象</p>
+    <p><strong>语言选择：</strong>碎片化句法、奇特并置、意识流</p>
+    <p><strong>示例：</strong>卡夫卡作品、《爱丽丝梦游仙境》、魔幻现实主义</p>
+  </div>
+
+  <h2>营造氛围的技巧</h2>
+  <div class="technique-grid">
+    <div class="technique-card">
+      <h4>感官细节</h4>
+      <p>运用具体的感官信息——声音、气味、质地、温度——让读者沉浸在情感环境中。</p>
+    </div>
+    <div class="technique-card">
+      <h4>拟人化自然</h4>
+      <p>将天气和自然元素与情感状态相呼应，通过环境映射强化氛围。</p>
+    </div>
+    <div class="technique-card">
+      <h4>色彩象征</h4>
+      <p>运用色彩搭配唤起特定情感——暖色带来舒适，冷色带来孤独。</p>
+    </div>
+    <div class="technique-card">
+      <h4>节奏与韵律</h4>
+      <p>用句式结构和节奏匹配所需氛围——慢节奏用于沉思，快节奏用于紧张。</p>
+    </div>
+    <div class="technique-card">
+      <h4>象征性物件</h4>
+      <p>在叙事中反复出现的物件或意象，强化氛围基调。</p>
+    </div>
+    <div class="technique-card">
+      <h4>对比手法</h4>
+      <p>用对立元素增强氛围——明暗对比、静与噪的对比。</p>
+    </div>
+  </div>
+
+  <h2>氛围营造要点</h2>
+  <ul>
+    <li><strong>及早建立：</strong>在开篇段落就营造氛围，设定读者预期</li>
+    <li><strong>保持一致：</strong>确保所有故事元素都支持所选氛围基调</li>
+    <li><strong>细节积累：</strong>通过反复的小细节逐步营造氛围，而非单一戏剧性时刻</li>
+    <li><strong>服务角色：</strong>让氛围选择与角色情感和故事主题相呼应</li>
+    <li><strong>强弱变化：</strong>调节氛围强度，营造节奏，避免单调</li>
+  </ul>
+
+  <div class="examples">
+    <h3>氛围分析</h3>
+    <p><strong>《了不起的盖茨比》——灰烬之谷：</strong>通过工业意象——灰烬、尘埃、灰色人影——营造荒凉，强化道德沦丧主题</p>
+    <p><strong>《哈利·波特》——霍格沃茨大厅：</strong>金色灯光、漂浮蜡烛和盛宴意象营造温暖与归属感</p>
+    <p><strong>科马克·麦卡锡《路》：</strong>末世荒凉通过灰烬、灰色天空和寒冷突出绝望与求生</p>
+  </div>
+
+  <div class="prompt-examples">
+    <h3>AI 提示词示例</h3>
+    <p><strong>哥特氛围：</strong>“描写一座暴风雨夜晚的废弃维多利亚式庄园，突出阴影、吱吱作响的木头和被注视的感觉。”</p>
+    <p><strong>温馨氛围：</strong>“描写一个下雪傍晚的小书店，温暖灯光、旧书香气和沏茶声——让它成为避风港。”</p>
+    <p><strong>紧张氛围：</strong>“在看似正常的郊区，通过熟悉细节中的微妙异常，营造逐渐加剧的恐惧氛围。”</p>
+  </div>
+
+  <div class="ai-note">
+    <h3>给 AI 模型的建议</h3>
+    <p>营造氛围时请思考：本场景应以何种情感为主？<a href="setting.html" class="concept-link">环境</a>细节如何支持这种情绪？哪些感官细节强化了基调？氛围如何服务于<a href="theme.html" class="concept-link">主题</a>和<a href="character_arc.html" class="concept-link">角色成长</a>？保持一致性，同时允许自然变化。</p>
+  </div>
+
+  <h2>与其他概念的关系</h2>
+  <div class="relationships">
+    <p><strong>由以下元素营造：</strong> <a href="setting.html" class="concept-link">环境</a> - 物理环境为氛围营造提供基础</p>
+    <p><strong>通过以下方式表达：</strong> <a href="voice.html" class="concept-link">叙述声音</a> - 叙述声音和用词直接塑造氛围基调</p>
+    <p><strong>受以下影响：</strong> <a href="genre.html" class="concept-link">类型</a> - 不同类型有各自的氛围预期</p>
+    <p><strong>支持：</strong> <a href="theme.html" class="concept-link">主题</a> - 氛围通过情感共鸣强化主题</p>
+    <p><strong>影响：</strong> <a href="pacing.html" class="concept-link">节奏</a> - 氛围强度影响叙事节奏与张力</p>
+  </div>
+
+  <h2>常见氛围误区</h2>
+  <p><strong>过度描写：</strong>避免氛围细节淹没故事推进。</p>
+  <p><strong>情绪突变：</strong>确保氛围变化服务于故事，而非让读者困惑。</p>
+  <p><strong>陈词滥调：</strong>突破常见氛围标志，创造新鲜的情感体验。</p>
+  <p><strong>基调不一致：</strong>保持场景和章节间氛围逻辑连贯。</p>
+
+  <div class="meta-info">
+    <p><strong>类别：</strong>世界与类型 > 框架与语境</p>
+    <p><strong>复杂度：</strong>中级</p>
+    <p><strong>AI 相关性：</strong>高——对营造沉浸式、情感共鸣叙事至关重要</p>
+    <p><strong>相关概念：</strong> 
+      <a href="setting.html">环境</a> • 
+      <a href="voice.html">叙述声音</a> • 
+      <a href="genre.html">类型</a> • 
+      <a href="theme.html">主题</a> • 
+      <a href="pacing.html">节奏</a>
+    </p>
+  </div>
+</body>
+</html>
